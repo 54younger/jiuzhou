@@ -4,8 +4,8 @@ import json, re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from dataclasses import asdict
 from pathlib import Path
-from core.models import WikiPage, Relation, KnowledgeGraph
-from core.interfaces import Extractor, LLMBackend
+from gragh_preparation.duild_graph.core.models import WikiPage, Relation, KnowledgeGraph
+from gragh_preparation.duild_graph.core.interfaces import Extractor, LLMBackend
 from tqdm.auto import tqdm
 
 _CLEAN_RES = [

@@ -1,7 +1,7 @@
 """LLM后端：Ollama（本地Qwen2.5-14B）和Mock（测试用）。"""
 from __future__ import annotations
 import json, subprocess, urllib.request, urllib.error
-from core.interfaces import LLMBackend
+from gragh_preparation.duild_graph.core.interfaces import LLMBackend
 
 
 class OllamaBackend(LLMBackend):

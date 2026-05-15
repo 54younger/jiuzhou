@@ -9,8 +9,8 @@
 from __future__ import annotations
 
 import re
-from core.models import WikiPage, KnowledgeGraph
-from core.interfaces import Extractor
+from gragh_preparation.duild_graph.core.models import WikiPage, KnowledgeGraph
+from gragh_preparation.duild_graph.core.interfaces import Extractor
 
 
 class EventDetailExtractor(Extractor):

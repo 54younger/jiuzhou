@@ -3,8 +3,8 @@ from __future__ import annotations
 import json, re
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
-from core.models import WikiPage, KnowledgeGraph
-from core.interfaces import Extractor, LLMBackend
+from gragh_preparation.duild_graph.core.models import WikiPage, KnowledgeGraph
+from gragh_preparation.duild_graph.core.interfaces import Extractor, LLMBackend
 from tqdm.auto import tqdm
 
 _CLEAN_RES = [

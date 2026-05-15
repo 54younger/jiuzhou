@@ -8,8 +8,8 @@ from __future__ import annotations
 
 import re
 
-from core.models import WikiPage, Entity, KnowledgeGraph
-from core.interfaces import Extractor
+from gragh_preparation.duild_graph.core.models import WikiPage, Entity, KnowledgeGraph
+from gragh_preparation.duild_graph.core.interfaces import Extractor
 
 CATEGORY_TYPE_MAP: dict[str, str] = {
     "人物": "Person",    "人族人物": "Person", "华族人物": "Person",
