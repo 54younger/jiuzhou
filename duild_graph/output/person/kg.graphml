@@ -1,0 +1,1821 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/graphml">
+  <key id="label"    for="node" attr.name="label"    attr.type="string"/>
+  <key id="type"     for="node" attr.name="type"     attr.type="string"/>
+  <key id="relation" for="edge" attr.name="relation" attr.type="string"/>
+  <key id="conf"     for="edge" attr.name="conf"     attr.type="double"/>
+  <graph id="jiuzhou" edgedefault="directed">
+    <node id="七海蕊">
+      <data key="label">七海蕊</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="七海怜">
+      <data key="label">七海怜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="七海震宇">
+      <data key="label">七海震宇</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="翼无忧">
+      <data key="label">翼无忧</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="晁高帝">
+      <data key="label">晁高帝</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="界海天">
+      <data key="label">界海天</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="谢雨安">
+      <data key="label">谢雨安</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="诸婴">
+      <data key="label">诸婴</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台寂">
+      <data key="label">瀛台寂</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="古弥远">
+      <data key="label">古弥远</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台檀灭">
+      <data key="label">瀛台檀灭</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="铁勒延陀">
+      <data key="label">铁勒延陀</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="也里牙火者">
+      <data key="label">也里牙火者</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台寒回">
+      <data key="label">瀛台寒回</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="舞裳妃">
+      <data key="label">舞裳妃</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="赤蛮">
+      <data key="label">赤蛮</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="楚叶">
+      <data key="label">楚叶</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="贺拔蔑老">
+      <data key="label">贺拔蔑老</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="蛮舞云罄">
+      <data key="label">蛮舞云罄</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台询">
+      <data key="label">瀛台询</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台白">
+      <data key="label">瀛台白</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台合">
+      <data key="label">瀛台合</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台彼">
+      <data key="label">瀛台彼</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="瀛台乐">
+      <data key="label">瀛台乐</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕归尘">
+      <data key="label">吕归尘</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕嵩">
+      <data key="label">吕嵩</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕守愚">
+      <data key="label">吕守愚</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕复">
+      <data key="label">吕复</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕鹰扬">
+      <data key="label">吕鹰扬</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕贺">
+      <data key="label">吕贺</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="厉长川">
+      <data key="label">厉长川</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="颜静龙">
+      <data key="label">颜静龙</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="拓拔山月">
+      <data key="label">拓拔山月</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="巴夯">
+      <data key="label">巴夯</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="巴赫">
+      <data key="label">巴赫</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="向异翅">
+      <data key="label">向异翅</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="风凌雪">
+      <data key="label">风凌雪</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="路然真">
+      <data key="label">路然真</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="贺旗">
+      <data key="label">贺旗</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="申祈">
+      <data key="label">申祈</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="莫南风">
+      <data key="label">莫南风</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="夏成烈">
+      <data key="label">夏成烈</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="风邡">
+      <data key="label">风邡</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="界明城">
+      <data key="label">界明城</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="谢明依">
+      <data key="label">谢明依</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白清羽">
+      <data key="label">白清羽</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="李凌心">
+      <data key="label">李凌心</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="原映雪">
+      <data key="label">原映雪</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="公山虚">
+      <data key="label">公山虚</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="路牵机">
+      <data key="label">路牵机</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="姬扬">
+      <data key="label">姬扬</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="苏瑾深">
+      <data key="label">苏瑾深</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="苏瞬卿">
+      <data key="label">苏瞬卿</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="梁轻侯">
+      <data key="label">梁轻侯</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="古风尘">
+      <data key="label">古风尘</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="云纹">
+      <data key="label">云纹</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="叶正勋">
+      <data key="label">叶正勋</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕戈">
+      <data key="label">吕戈</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="彭千蠡">
+      <data key="label">彭千蠡</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="阿堪提">
+      <data key="label">阿堪提</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="翼天瞻">
+      <data key="label">翼天瞻</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="索隐">
+      <data key="label">索隐</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="楚道石">
+      <data key="label">楚道石</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="姬惟诚">
+      <data key="label">姬惟诚</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="商博良">
+      <data key="label">商博良</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白崇吉">
+      <data key="label">白崇吉</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="羽然">
+      <data key="label">羽然</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="牧云笙">
+      <data key="label">牧云笙</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="穆如寒江">
+      <data key="label">穆如寒江</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="百里长青">
+      <data key="label">百里长青</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="姬昀璁">
+      <data key="label">姬昀璁</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白舜">
+      <data key="label">白舜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="冈无畏">
+      <data key="label">冈无畏</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="古月衣">
+      <data key="label">古月衣</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="华碧海">
+      <data key="label">华碧海</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="姬昌夜">
+      <data key="label">姬昌夜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="姬野">
+      <data key="label">姬野</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="梁秋颂">
+      <data key="label">梁秋颂</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="山碧空">
+      <data key="label">山碧空</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="西门也静">
+      <data key="label">西门也静</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="胤成帝">
+      <data key="label">胤成帝</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="嬴无翳">
+      <data key="label">嬴无翳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="幽长吉">
+      <data key="label">幽长吉</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="墨先生">
+      <data key="label">墨先生</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="牧云德">
+      <data key="label">牧云德</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="牧云勤">
+      <data key="label">牧云勤</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="牧云严霜">
+      <data key="label">牧云严霜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="穆如槊">
+      <data key="label">穆如槊</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="南枯月漓">
+      <data key="label">南枯月漓</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="硕风和叶">
+      <data key="label">硕风和叶</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="苏语凝">
+      <data key="label">苏语凝</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="盼兮">
+      <data key="label">盼兮</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白渝行">
+      <data key="label">白渝行</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白鹿颜">
+      <data key="label">白鹿颜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="项空月">
+      <data key="label">项空月</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="息衍">
+      <data key="label">息衍</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白煌">
+      <data key="label">白煌</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白胤">
+      <data key="label">白胤</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白舟月">
+      <data key="label">白舟月</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="月亮 (彩虹的尽头)">
+      <data key="label">月亮 (彩虹的尽头)</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕青阳">
+      <data key="label">吕青阳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕岩">
+      <data key="label">吕岩</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕衡">
+      <data key="label">吕衡</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕破海">
+      <data key="label">吕破海</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕豹隐">
+      <data key="label">吕豹隐</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕博罕">
+      <data key="label">吕博罕</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="周贵人">
+      <data key="label">周贵人</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白苌">
+      <data key="label">白苌</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="秋虹 (魅)">
+      <data key="label">秋虹 (魅)</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白舒容">
+      <data key="label">白舒容</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="辰月之龙">
+      <data key="label">辰月之龙</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="云胡不归">
+      <data key="label">云胡不归</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="龙襄">
+      <data key="label">龙襄</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="古玛">
+      <data key="label">古玛</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="墨染">
+      <data key="label">墨染</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="假汤若林">
+      <data key="label">假汤若林</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="茳勤">
+      <data key="label">茳勤</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="茳图阖">
+      <data key="label">茳图阖</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="经世常">
+      <data key="label">经世常</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="君无行">
+      <data key="label">君无行</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="洪方">
+      <data key="label">洪方</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="鹄半城">
+      <data key="label">鹄半城</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="旷辉">
+      <data key="label">旷辉</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="旷老大">
+      <data key="label">旷老大</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="雷冰">
+      <data key="label">雷冰</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="楝岳">
+      <data key="label">楝岳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="陆良羽">
+      <data key="label">陆良羽</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="骆韬">
+      <data key="label">骆韬</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="孟桐">
+      <data key="label">孟桐</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="沐沉语">
+      <data key="label">沐沉语</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="沐闲歌">
+      <data key="label">沐闲歌</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="南鱼">
+      <data key="label">南鱼</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="南鱼师父">
+      <data key="label">南鱼师父</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="阳墨">
+      <data key="label">阳墨</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="阳胜">
+      <data key="label">阳胜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="翼宁安">
+      <data key="label">翼宁安</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="羽崇">
+      <data key="label">羽崇</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="羽腾林">
+      <data key="label">羽腾林</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="云轻瑶">
+      <data key="label">云轻瑶</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="云山岳">
+      <data key="label">云山岳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="云仲非">
+      <data key="label">云仲非</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="秋落">
+      <data key="label">秋落</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="萨特拉">
+      <data key="label">萨特拉</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="檀天明">
+      <data key="label">檀天明</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="汤行">
+      <data key="label">汤行</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="汤若林">
+      <data key="label">汤若林</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="棠天">
+      <data key="label">棠天</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="天恒与">
+      <data key="label">天恒与</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="天惊翼">
+      <data key="label">天惊翼</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="纬苍然">
+      <data key="label">纬苍然</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="纬翔空">
+      <data key="label">纬翔空</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="雪寒">
+      <data key="label">雪寒</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="班扎烈">
+      <data key="label">班扎烈</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="英氏夫人">
+      <data key="label">英氏夫人</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="程重晋">
+      <data key="label">程重晋</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="赤浩年">
+      <data key="label">赤浩年</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="达德里">
+      <data key="label">达德里</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="丹胡">
+      <data key="label">丹胡</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="德秋">
+      <data key="label">德秋</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="莫卢">
+      <data key="label">莫卢</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="段琛岳">
+      <data key="label">段琛岳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="木亥阳">
+      <data key="label">木亥阳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="彭连云">
+      <data key="label">彭连云</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="其其格">
+      <data key="label">其其格</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="秋络">
+      <data key="label">秋络</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="塞雯娜">
+      <data key="label">塞雯娜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="苏哈">
+      <data key="label">苏哈</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="呼都鲁汗">
+      <data key="label">呼都鲁汗</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="拓跋山月">
+      <data key="label">拓跋山月</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="铁颜">
+      <data key="label">铁颜</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="呼玛">
+      <data key="label">呼玛</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="铁叶">
+      <data key="label">铁叶</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="华茗">
+      <data key="label">华茗</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="斡根赤·脱克勒">
+      <data key="label">斡根赤·脱克勒</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="柯烈的">
+      <data key="label">柯烈的</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="亦户都·斡赤斤">
+      <data key="label">亦户都·斡赤斤</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="伯里克利">
+      <data key="label">伯里克利</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="嬴无妄">
+      <data key="label">嬴无妄</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="雷碧城">
+      <data key="label">雷碧城</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="李桐">
+      <data key="label">李桐</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="龙格泯">
+      <data key="label">龙格泯</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="龙篱">
+      <data key="label">龙篱</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="楼苏·勒摩·斡尔寒">
+      <data key="label">楼苏·勒摩·斡尔寒</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="楼炎.蒙勒火儿.斡尔寒">
+      <data key="label">楼炎.蒙勒火儿.斡尔寒</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="路方同">
+      <data key="label">路方同</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="陆子俞">
+      <data key="label">陆子俞</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="路仲凯">
+      <data key="label">路仲凯</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="洛辉阳">
+      <data key="label">洛辉阳</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="洛子鄢">
+      <data key="label">洛子鄢</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="吕舜·玛耶·帕苏尔">
+      <data key="label">吕舜·玛耶·帕苏尔</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="马鲁康祖">
+      <data key="label">马鲁康祖</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="马求桐">
+      <data key="label">马求桐</data>
+      <data key="type">Person</data>
+    </node>
+    <node id="白毅">
+      <data key="label">白毅</data>
+      <data key="type">Person</data>
+    </node>
+    <edge id="e0" source="七海蕊" target="七海震宇">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e1" source="七海怜" target="诸婴">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e2" source="南枯月漓" target="牧云勤">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e3" source="南枯月漓" target="牧云勤">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e4" source="纬翔空" target="纬苍然">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e5" source="伯里克利" target="塞雯娜">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e6" source="古弥远" target="瀛台寂">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e7" source="吕归尘" target="吕嵩">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e8" source="吕归尘" target="翼天瞻">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e9" source="吕归尘" target="息衍">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e10" source="吕归尘" target="姬野">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e11" source="吕归尘" target="羽然">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e12" source="瀛台寂" target="蛮舞云罄">
+      <data key="relation">朋友/知己</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e13" source="吕守愚" target="吕嵩">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e14" source="吕守愚" target="吕复">
+      <data key="relation">兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e15" source="吕守愚" target="吕鹰扬">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e16" source="吕守愚" target="吕豹隐">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e17" source="谢明依" target="吕戈">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e18" source="谢明依" target="吕戈">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e19" source="谢明依" target="白清羽">
+      <data key="relation">敌对</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e20" source="公山虚" target="白清羽">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e21" source="李凌心" target="白清羽">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e22" source="李凌心" target="苏瑾深">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e23" source="李凌心" target="叶正勋">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e24" source="李凌心" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e25" source="公山虚" target="白清羽">
+      <data key="relation">教授</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e26" source="公山虚" target="楚道石">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e27" source="姬扬" target="白清羽">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e28" source="公山虚" target="姬扬">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e29" source="李凌心" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e30" source="叶正勋" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e31" source="苏瑾深" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e32" source="翼天瞻" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e33" source="苏瑾深" target="白清羽">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e34" source="苏瑾深" target="公山虚">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e35" source="苏瑾深" target="李凌心">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e36" source="苏瑾深" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e37" source="苏瑾深" target="叶正勋">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e38" source="苏瞬卿" target="幽长吉">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e39" source="苏瞬卿" target="息衍">
+      <data key="relation">暧昧关系</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e40" source="息衍" target="翼天瞻">
+      <data key="relation">盟友</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e41" source="息衍" target="苏瞬卿">
+      <data key="relation">保护</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e42" source="阿堪提" target="古风尘">
+      <data key="relation">宽恕</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e43" source="古风尘" target="阿堪提">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e44" source="古风尘" target="阿堪提">
+      <data key="relation">同路人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e45" source="叶正勋" target="白清羽">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e46" source="叶正勋" target="苏瑾深">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e47" source="叶正勋" target="李凌心">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e48" source="叶正勋" target="姬扬">
+      <data key="relation">挚友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e49" source="叶正勋" target="彭千蠡">
+      <data key="relation">妹夫</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e50" source="彭千蠡" target="梁轻侯">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e51" source="彭千蠡" target="嬴无翳">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e52" source="阿堪提" target="古风尘">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e53" source="翼天瞻" target="息衍">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e54" source="翼天瞻" target="姬扬">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e55" source="姬惟诚" target="姬扬">
+      <data key="relation">同父异母兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e56" source="翼天瞻" target="羽然">
+      <data key="relation">救下</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e57" source="羽然" target="姬野">
+      <data key="relation">结识</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e58" source="羽然" target="吕归尘">
+      <data key="relation">结识</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e59" source="羽然" target="姬野">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e60" source="羽然" target="吕归尘">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e61" source="羽然" target="项空月">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e62" source="羽然" target="龙襄">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e63" source="羽然" target="西门也静">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e64" source="牧云笙" target="牧云勤">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e65" source="牧云笙" target="牧云德">
+      <data key="relation">表兄</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e66" source="牧云笙" target="穆如寒江">
+      <data key="relation">朋友&amp;宿敌</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e67" source="牧云笙" target="盼兮">
+      <data key="relation">恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e68" source="穆如寒江" target="穆如槊">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e69" source="穆如槊" target="穆如寒江">
+      <data key="relation">父亲</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e70" source="苏语凝" target="穆如寒江">
+      <data key="relation">恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e71" source="牧云笙" target="穆如寒江">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e72" source="姬昀璁" target="牧云笙">
+      <data key="relation">君臣</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e73" source="姬昀璁" target="牧云笙">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e74" source="姬昀璁" target="牧云笙">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e75" source="姬昀璁" target="牧云笙">
+      <data key="relation">疑似暗恋</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e76" source="古月衣" target="冈无畏">
+      <data key="relation">敬重</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e77" source="华碧海" target="公山虚">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e78" source="山碧空" target="华碧海">
+      <data key="relation">师兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e79" source="华碧海" target="翼天瞻">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e80" source="姬昌夜" target="姬野">
+      <data key="relation">兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e81" source="姬昌夜" target="姬野">
+      <data key="relation">效忠</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e82" source="姬昌夜" target="姬野">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e83" source="姬扬" target="姬野">
+      <data key="relation">曾祖</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e84" source="姬野" target="姬扬">
+      <data key="relation">曾孙</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e85" source="姬野" target="吕归尘">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e86" source="姬野" target="嬴无翳">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e87" source="雷碧城" target="梁秋颂">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e88" source="山碧空" target="公山虚">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e89" source="山碧空" target="华碧海">
+      <data key="relation">师兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e90" source="山碧空" target="项空月">
+      <data key="relation">师兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e91" source="西门也静" target="姬野">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e92" source="姬野" target="西门也静">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e93" source="吕归尘" target="西门也静">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e94" source="龙襄" target="西门也静">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e95" source="项空月" target="西门也静">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e96" source="羽然" target="西门也静">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e97" source="胤成帝" target="白毅">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e98" source="嬴无翳" target="嬴无妄">
+      <data key="relation">弑兄夺位</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e99" source="嬴无翳" target="秋络">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e100" source="嬴无翳" target="白鹿颜">
+      <data key="relation">敌对</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e101" source="嬴无翳" target="雷碧城">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e102" source="嬴无翳" target="姬野">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e103" source="墨先生" target="牧云德">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e104" source="牧云德" target="墨先生">
+      <data key="relation">傀儡</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e105" source="牧云德" target="牧云笙">
+      <data key="relation">堂兄</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e106" source="牧云德" target="墨先生">
+      <data key="relation">师父</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e107" source="牧云勤" target="牧云笙">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e108" source="牧云严霜" target="硕风和叶">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e109" source="牧云严霜" target="硕风和叶">
+      <data key="relation">俘虏</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e110" source="硕风和叶" target="牧云严霜">
+      <data key="relation">心仪对象</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e111" source="穆如槊" target="穆如寒江">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e112" source="穆如寒江" target="穆如槊">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e113" source="南枯月漓" target="苏语凝">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e114" source="苏语凝" target="南枯月漓">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e115" source="硕风和叶" target="牧云严霜">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e116" source="苏语凝" target="穆如寒江">
+      <data key="relation">恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e117" source="苏语凝" target="南枯月漓">
+      <data key="relation">情敌</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e118" source="牧云笙" target="盼兮">
+      <data key="relation">婚姻/恋爱关系</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e119" source="牧云勤" target="盼兮">
+      <data key="relation">下旨烧死</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e120" source="牧云德" target="盼兮">
+      <data key="relation">抢占先机得到</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e121" source="牧云笙" target="盼兮">
+      <data key="relation">帮助/救</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e122" source="姬野" target="吕归尘">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e123" source="拓跋山月" target="吕归尘">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e124" source="息衍" target="吕归尘">
+      <data key="relation">师徒</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e125" source="息衍" target="姬野">
+      <data key="relation">师徒</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e126" source="项空月" target="公山虚">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e127" source="项空月" target="雷碧城">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e128" source="项空月" target="山碧空">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e129" source="项空月" target="华碧海">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e130" source="项空月" target="幽长吉">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e131" source="项空月" target="嬴无翳">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e132" source="项空月" target="白毅">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e133" source="项空月" target="息衍">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e134" source="项空月" target="姬野">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e135" source="项空月" target="吕归尘">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e136" source="项空月" target="羽然">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e137" source="项空月" target="龙襄">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e138" source="息衍" target="白毅">
+      <data key="relation">并称</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e139" source="息衍" target="姬野">
+      <data key="relation">师徒关系</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e140" source="息衍" target="吕归尘">
+      <data key="relation">师徒关系</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e141" source="姬扬" target="辰月之龙">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e142" source="翼天瞻" target="姬扬">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e143" source="苏瑾深" target="翼天瞻">
+      <data key="relation">同学</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e144" source="白煌" target="白胤">
+      <data key="relation">堂弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e145" source="假汤若林" target="汤若林">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e146" source="假汤若林" target="南鱼">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e147" source="茳图阖" target="陆良羽">
+      <data key="relation">效忠</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e148" source="经世常" target="君无行">
+      <data key="relation">拜访</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e149" source="经世常" target="纬翔空">
+      <data key="relation">拒绝建议</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e150" source="经世常" target="云轻瑶">
+      <data key="relation">被救下</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e151" source="君无行" target="云轻瑶">
+      <data key="relation">弟子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e152" source="君无行" target="纬苍然">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e153" source="君无行" target="雷冰">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e154" source="洪方" target="沐闲歌">
+      <data key="relation">逃亡途中遇见</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e155" source="洪方" target="南鱼">
+      <data key="relation">受委托替疗伤</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e156" source="洪方" target="阳胜">
+      <data key="relation">挟持了村长</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e157" source="洪方" target="沐沉语">
+      <data key="relation">受委托带回</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e158" source="雷冰" target="纬苍然">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e159" source="雷冰" target="纬翔空">
+      <data key="relation">母子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e160" source="纬翔空" target="雷冰">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e161" source="雷冰" target="君无行">
+      <data key="relation">盟友</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e162" source="楝岳" target="旷辉">
+      <data key="relation">战友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e163" source="沐沉语" target="沐闲歌">
+      <data key="relation">姐妹</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e164" source="沐沉语" target="南鱼">
+      <data key="relation">朋友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e165" source="沐闲歌" target="沐沉语">
+      <data key="relation">姐妹</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e166" source="沐闲歌" target="南鱼">
+      <data key="relation">恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e167" source="南鱼" target="南鱼师父">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e168" source="南鱼" target="沐闲歌">
+      <data key="relation">婚姻/恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e169" source="南鱼" target="汤若林">
+      <data key="relation">盟友</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e170" source="南鱼" target="假汤若林">
+      <data key="relation">敌对</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e171" source="南鱼" target="沐沉语">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e172" source="南鱼" target="阳胜">
+      <data key="relation">盟友</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e173" source="南鱼" target="天惊翼">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e174" source="南鱼" target="云仲非">
+      <data key="relation">盟友</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e175" source="南鱼师父" target="南鱼">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e176" source="南鱼师父" target="汤若林">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e177" source="南鱼师父" target="羽腾林">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e178" source="南鱼师父" target="云仲非">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e179" source="阳墨" target="阳胜">
+      <data key="relation">兄弟/姐妹</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e180" source="阳墨" target="阳胜">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e181" source="阳胜" target="南鱼">
+      <data key="relation">收留</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e182" source="阳胜" target="阳墨">
+      <data key="relation">堂弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e183" source="羽崇" target="纬翔空">
+      <data key="relation">下属</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e184" source="纬翔空" target="羽崇">
+      <data key="relation">上司</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e185" source="羽腾林" target="南鱼">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e186" source="羽腾林" target="沐闲歌">
+      <data key="relation">搏杀</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e187" source="云轻瑶" target="君无行">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e188" source="纬翔空" target="秋落">
+      <data key="relation">朋友</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e189" source="云轻瑶" target="纬翔空">
+      <data key="relation">恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e190" source="云轻瑶" target="君无行">
+      <data key="relation">效忠</data>
+      <data key="conf">0.6</data>
+    </edge>
+    <edge id="e191" source="云仲非" target="沐闲歌">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e192" source="云仲非" target="南鱼">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e193" source="萨特拉" target="阳胜">
+      <data key="relation">村民</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e194" source="萨特拉" target="阳墨">
+      <data key="relation">激发精神力者</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e195" source="汤若林" target="南鱼">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e196" source="汤若林" target="假汤若林">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e197" source="天恒与" target="天惊翼">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e198" source="天惊翼" target="天恒与">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e199" source="天惊翼" target="沐沉语">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e200" source="纬苍然" target="雷冰">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e201" source="纬苍然" target="纬翔空">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e202" source="纬苍然" target="君无行">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e203" source="纬翔空" target="纬苍然">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e204" source="纬翔空" target="雷冰">
+      <data key="relation">母子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e205" source="纬翔空" target="云轻瑶">
+      <data key="relation">恋人</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e206" source="英氏夫人" target="吕归尘">
+      <data key="relation">照顾</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e207" source="程重晋" target="胤成帝">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e208" source="赤浩年" target="胤成帝">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e209" source="吕归尘" target="赤浩年">
+      <data key="relation">保护对象</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e210" source="德秋" target="息衍">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e211" source="莫卢" target="息衍">
+      <data key="relation">同僚</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e212" source="木亥阳" target="吕归尘">
+      <data key="relation">效忠</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e213" source="木亥阳" target="吕归尘">
+      <data key="relation">跟随</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e214" source="彭连云" target="吕归尘">
+      <data key="relation">敌视</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e215" source="彭连云" target="羽然">
+      <data key="relation">敌视</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e216" source="彭连云" target="姬野">
+      <data key="relation">敌视</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e217" source="苏哈" target="吕戈">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e218" source="苏哈" target="吕嵩">
+      <data key="relation">兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e219" source="苏哈" target="吕守愚">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e220" source="呼都鲁汗" target="吕嵩">
+      <data key="relation">妹夫</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e221" source="呼都鲁汗" target="吕归尘">
+      <data key="relation">外甥</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e222" source="呼都鲁汗" target="山碧空">
+      <data key="relation">合作</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e223" source="拓跋山月" target="息衍">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e224" source="铁颜" target="巴夯">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e225" source="铁颜" target="铁叶">
+      <data key="relation">兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e226" source="呼玛" target="巴夯">
+      <data key="relation">同僚/同事</data>
+      <data key="conf">0.8</data>
+    </edge>
+    <edge id="e227" source="铁叶" target="巴夯">
+      <data key="relation">父子</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e228" source="铁叶" target="铁颜">
+      <data key="relation">兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e229" source="斡根赤·脱克勒" target="亦户都·斡赤斤">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e230" source="斡根赤·脱克勒" target="吕守愚">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e231" source="斡根赤·脱克勒" target="吕鹰扬">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e232" source="柯烈的" target="吕归尘">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e233" source="亦户都·斡赤斤" target="吕守愚">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e234" source="亦户都·斡赤斤" target="吕鹰扬">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e235" source="亦户都·斡赤斤" target="斡根赤·脱克勒">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e236" source="嬴无妄" target="嬴无翳">
+      <data key="relation">兄弟</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e237" source="雷碧城" target="胤成帝">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e238" source="雷碧城" target="息衍">
+      <data key="relation">对手</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e239" source="雷碧城" target="白毅">
+      <data key="relation">对手</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e240" source="嬴无翳" target="雷碧城">
+      <data key="relation">国主</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e241" source="山碧空" target="雷碧城">
+      <data key="relation">师兄</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e242" source="李桐" target="嬴无翳">
+      <data key="relation">君臣</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e243" source="呼玛" target="楼苏·勒摩·斡尔寒">
+      <data key="relation">奴仆</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e244" source="路方同" target="吕归尘">
+      <data key="relation">师徒</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e245" source="路仲凯" target="白毅">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e246" source="洛子鄢" target="梁秋颂">
+      <data key="relation">国主</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e247" source="吕舜·玛耶·帕苏尔" target="吕戈">
+      <data key="relation">姐妹</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e248" source="吕舜·玛耶·帕苏尔" target="白清羽">
+      <data key="relation">婚姻</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e249" source="马鲁康祖" target="翼天瞻">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e250" source="马鲁康祖" target="息衍">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e251" source="马鲁康祖" target="幽长吉">
+      <data key="relation">盟友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e252" source="马求桐" target="吕归尘">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e253" source="白毅" target="胤成帝">
+      <data key="relation">效忠</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e254" source="白毅" target="息衍">
+      <data key="relation">好友</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e255" source="白毅" target="嬴无翳">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e256" source="雷碧城" target="白毅">
+      <data key="relation">敌对</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e257" source="翼天瞻" target="白毅">
+      <data key="relation">会面</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e258" source="息衍" target="白毅">
+      <data key="relation">会面</data>
+      <data key="conf">1.0</data>
+    </edge>
+    <edge id="e259" source="古月衣" target="白毅">
+      <data key="relation">会面</data>
+      <data key="conf">1.0</data>
+    </edge>
+  </graph>
+</graphml>

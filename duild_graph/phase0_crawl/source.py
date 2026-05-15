@@ -1,4 +1,4 @@
-"""阶段0：从 pages_content_filtered.json 加载 WikiPage 对象。"""
+"""阶段0：从 pages_content_filtered_cleaned.json 加载 WikiPage 对象。"""
 from __future__ import annotations
 import json
 from pathlib import Path
@@ -6,7 +6,7 @@ from typing import Iterator
 from core.models import WikiPage
 from core.interfaces import PageSource
 
-DEFAULT_PATH = Path(__file__).parent.parent / "data" / "pages_content_filtered.json"
+DEFAULT_PATH = Path(__file__).parent.parent / "data" / "pages_content_filtered_cleaned.json"
 
 
 class FilePageSource(PageSource):
