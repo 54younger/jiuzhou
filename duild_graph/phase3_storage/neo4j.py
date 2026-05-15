@@ -1,8 +1,8 @@
 """阶段3：Neo4j Cypher脚本导出。"""
 from __future__ import annotations
 from pathlib import Path
-from duild_graph.core.models import KnowledgeGraph
-from duild_graph.core.interfaces import GraphStore
+from core.models import KnowledgeGraph
+from core.interfaces import GraphStore
 
 
 def _esc(s: str) -> str:

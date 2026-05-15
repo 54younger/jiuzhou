@@ -1,5 +1,6 @@
 from .template import TemplateExtractor
 from .wikilink import WikilinkExtractor
 from .timeline import TimelineExtractor
+from .event_person import EventPersonExtractor
 
-__all__ = ["TemplateExtractor", "WikilinkExtractor", "TimelineExtractor"]
+__all__ = ["TemplateExtractor", "WikilinkExtractor", "TimelineExtractor", "EventPersonExtractor"]
