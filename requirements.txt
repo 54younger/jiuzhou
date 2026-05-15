@@ -1,0 +1,11 @@
+# 爬虫（phase0）
+curl_cffi>=0.7
+
+# LLM后端（phase2，Ollama REST）
+requests>=2.31
+
+# 测试
+pytest>=8.0
+
+# Notebook（可选）
+jupyter>=1.0
