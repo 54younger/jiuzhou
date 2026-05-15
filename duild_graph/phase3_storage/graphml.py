@@ -1,8 +1,8 @@
 """阶段3：GraphML导出（Gephi / Cytoscape 可视化）。"""
 from __future__ import annotations
 from pathlib import Path
-from core.models import KnowledgeGraph
-from core.interfaces import GraphStore
+from duild_graph.core.models import KnowledgeGraph
+from duild_graph.core.interfaces import GraphStore
 
 
 def _x(s: str) -> str:

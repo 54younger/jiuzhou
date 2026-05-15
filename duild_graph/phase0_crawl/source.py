@@ -3,8 +3,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 from typing import Iterator
-from core.models import WikiPage
-from core.interfaces import PageSource
+from duild_graph.core.models import WikiPage
+from duild_graph.core.interfaces import PageSource
 
 DEFAULT_PATH = Path(__file__).parent.parent / "data" / "pages_content_filtered.json"
 

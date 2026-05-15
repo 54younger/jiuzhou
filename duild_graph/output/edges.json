@@ -1,0 +1,6190 @@
+[
+  {
+    "source": "七海蕊",
+    "target": "七海震宇",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "'''七海蕊'''，族人称为朱颜公主，是[[七海震宇]]的小女儿。<ref>{{作品引用|朱颜记|人物简介}}</ref>  ==参考资"
+  },
+  {
+    "source": "七海怜",
+    "target": "诸婴",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "因代夜北遗民请命而被晁帝封为“青蘅公主”，后来成为[[晁朝]][[越州]]大都护[[诸婴]]的妻子。<ref>{{作品引用|朱颜记|人物简介}}</ref>  ==参考资料"
+  },
+  {
+    "source": "南枯月漓",
+    "target": "牧云勤",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "]十分嫉恨，多次仗着其出身名门，对苏语凝百般羞辱，更是几次三番设计陷害。  明帝[[牧云勤]]病逝后，以南枯萁为首的皇后一党诛杀杭克敏，拥不过五岁的十一皇子[[牧云合戈]]为"
+  },
+  {
+    "source": "南枯月漓",
+    "target": "牧云勤",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "]十分嫉恨，多次仗着其出身名门，对苏语凝百般羞辱，更是几次三番设计陷害。  明帝[[牧云勤]]病逝后，以南枯萁为首的皇后一党诛杀杭克敏，拥不过五岁的十一皇子[[牧云合戈]]为"
+  },
+  {
+    "source": "纬翔空",
+    "target": "纬苍然",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "}</ref>  ==人物生平==  纬翔空，20来岁，宁州[[虎翼司]]总监察[[纬苍然]]的儿子。为了超越父亲，纬翔空独自到澜州发展，担任莱米克城邦虎翼司的监察使，也是澜"
+  },
+  {
+    "source": "伯里克利",
+    "target": "塞雯娜",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "'''伯里克利·斯达克'''，羽族，[[塞雯娜]]的丈夫，[[翼罕|翼罕·伏尔柯·斯达克]]的父亲。<ref name=\"缥缈录\""
+  },
+  {
+    "source": "青阳巨箕山之败",
+    "target": "蛮舞云罄生",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "新青阳崛起",
+    "target": "瀛海部被灭",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "胤仁帝与羽族缔结协议",
+    "target": "吕戈出生",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂出生",
+    "target": "瀛台询赴北都为质",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "息衍翼天瞻马鲁康祖商议再次召集天驱",
+    "target": "吕嵩驾崩朔北进攻北都",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "息衍被囚",
+    "target": "南淮劫囚案",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬野射杀华碧海",
+    "target": "白眭斥看周贵人在殿上起舞",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白眭斥看周贵人在殿上起舞",
+    "target": "野尘军攻破毕止城门",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "龙柱尊带府兵欲捉鹿舞",
+    "target": "龙柱尊与青罗单挑",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬野请教翼天瞻枪术",
+    "target": "姬野出战蛮族少年武士",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕鹰扬夺权",
+    "target": "吕守愚被处囊刑",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅活动适应新身体",
+    "target": "魅用冰刃割伤月亮的胸口",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅用冰刃割伤月亮的胸口",
+    "target": "魅用冰晶咒核使月亮的心脏结冰",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寒回被逐",
+    "target": "瀛台寒回返回瀛棘部",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寒回返回瀛棘部",
+    "target": "瀛台梦龙被杀",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅放弃被束缚的身体",
+    "target": "魅飘走离开",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕守愚派吕鹰扬谈判求和",
+    "target": "吕鹰扬夺权",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹将白舒容救出虚界",
+    "target": "云纹答应引荐白舒容入阁",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白苌和车队一同出发前往龙渊阁",
+    "target": "白苌半路转回甘赴国难",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白苌半路转回甘赴国难",
+    "target": "野尘军开始进攻毕止城",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第二铁旅铁线河决战",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台檀灭出生",
+    "target": "瀛台寒回成为扶风王",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寒回成为扶风王",
+    "target": "瀛台寒回被逐",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容被带离王宫",
+    "target": "野尘军士兵攻入王宫",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "野尘军士兵攻入王宫",
+    "target": "龙襄与白苌决斗",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "翼罕找到翼天瞻和羽然",
+    "target": "羽然接见翼罕",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅到达北陆",
+    "target": "风炎第一铁旅战胜草原部落",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅战胜草原部落",
+    "target": "虎豹骑前往铁线河",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅战胜草原部落",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白徵明打破华蛮和平",
+    "target": "蛮蝗形成",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬野与吕归尘互换指套",
+    "target": "息衍自请教习吕归尘行兵布阵",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "息衍自请教习吕归尘行兵布阵",
+    "target": "嬴无翳回到离国",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "野尘军成立",
+    "target": "向异翅牺牲",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "天罗刺杀苏晋安失败",
+    "target": "白发鬼杀易小冉",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "天女葵自尽",
+    "target": "叶染青进入缇卫第七卫",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "叶染青进入缇卫第七卫",
+    "target": "叶染青杀陈重",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "公山虚被缉捕下狱",
+    "target": "公山虚失踪",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹在溪谷遇到白舒容",
+    "target": "云纹帮助栗筑用法术酿造雪百合酒",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "西凉关之战",
+    "target": "第一次青瀛之战爆发",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白礼年暴毙",
+    "target": "顾宛瑶走失",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "顾宛瑶走失",
+    "target": "古伦俄初遇白崇吉",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "晟朝建立",
+    "target": "雪炽原之盟",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "雪炽原之盟",
+    "target": "端朝建立",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "野尘军开始进攻毕止城",
+    "target": "白眭斥要齐曼在殿上记录国史",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白眭斥要齐曼在殿上记录国史",
+    "target": "姬野射杀华碧海",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白清羽去世",
+    "target": "白纯澹去世",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹到蓬山阁买桂花酒",
+    "target": "原启烈的车队朝蓬山阁所在街道过来",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂被软禁",
+    "target": "瀛台询继位被刺杀",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台询继位被刺杀",
+    "target": "瀛台寂即位",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "嵋宫之战",
+    "target": "白清羽去世",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "嵋宫之战",
+    "target": "姬扬被拉杀",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台梦龙被杀",
+    "target": "瀛台灵符继位",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白清羽登基",
+    "target": "公山虚思过",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "古伦俄初遇白崇吉",
+    "target": "白崇吉即位",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹在春分祭典思考世界末日",
+    "target": "云纹被云度关禁闭读书打发时间",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹被云度关禁闭读书打发时间",
+    "target": "魅活动适应新身体",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "月亮开启人类分身",
+    "target": "魅被月神的祝福束缚在月亮的尸体边上",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅被月神的祝福束缚在月亮的尸体边上",
+    "target": "魅放弃被束缚的身体",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "月亮为魅造型身体",
+    "target": "云纹在春分祭典思考世界末日",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬扬被拉杀",
+    "target": "白清羽去世",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容参加第一次入阁引荐会",
+    "target": "莫十七在居所指点白舒容",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂送至蛮舞部为质",
+    "target": "瀛台三兄弟至龙牙温泉河垦屯",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台三兄弟至龙牙温泉河垦屯",
+    "target": "青阳巨箕山之败",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕嵩葬礼",
+    "target": "豹狼之乱",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "印明关战役",
+    "target": "叶正勋被俘",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风虎骑兵败于铁浮屠",
+    "target": "叶正勋被俘",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "叶正勋被俘",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "第一次风炎北伐",
+    "target": "第二次风炎北伐",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "第二次风炎北伐",
+    "target": "风炎北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容目睹屠杀劫掠后的平民区",
+    "target": "车队载休国财富到达龙渊阁",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "车队载休国财富到达龙渊阁",
+    "target": "青弦带白舒容到达龙渊阁入口",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白清羽第一次踏上北陆",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白清羽第一次踏上北陆",
+    "target": "风炎第一铁旅到达北陆",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅到达北陆",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅飘走离开",
+    "target": "白眭斥请求将白苌托蔽于龙渊阁",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白眭斥请求将白苌托蔽于龙渊阁",
+    "target": "白苌和车队一同出发前往龙渊阁",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹离开房间遇到收集花汁的栗筑",
+    "target": "云纹在溪谷遇到白舒容",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "李凌心试图营救叶正勋",
+    "target": "李凌心进入彤云山失踪",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "李凌心进入彤云山失踪",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "云纹帮助栗筑用法术酿造雪百合酒",
+    "target": "井无攸派白舒容察看酒香",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘继承苍云古齿剑",
+    "target": "姬野与吕归尘互换指套",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "虎豹骑前往铁线河",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂结识古弥远",
+    "target": "瀛台檀灭死亡",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "辰月开始对诸侯发出教旨",
+    "target": "顾西园入天启",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "顾西园入天启",
+    "target": "魏长亭受初召",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "山碧空会见北陆大君",
+    "target": "厉长川携大君的信前往东陆",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕光出生",
+    "target": "吕戈出生",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "古伦俄诛杀宗祀党",
+    "target": "辰月教成为国教",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "息辕与吕归尘送小舟公主前往下唐",
+    "target": "下唐紫寰宫凯旋大典",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅班师回朝",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "北都城陷入内斗",
+    "target": "吕戈救出吕归尘",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕戈救出吕归尘",
+    "target": "吕归尘杀吕鹰扬",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "李凌心布下风波阵",
+    "target": "姬扬率部斩杀牦牛骑兵",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬扬率部斩杀牦牛骑兵",
+    "target": "风炎第一铁旅兵临北都城下",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬扬率部斩杀牦牛骑兵",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "第一次风炎北伐",
+    "target": "风炎北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "燹王朝建立",
+    "target": "燹王朝移民中州屯垦",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "蛮舞云罄生",
+    "target": "铁勒延陀投奔瀛台檀灭",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台三兄弟至龙牙温泉河垦屯",
+    "target": "铁勒延陀投奔瀛台檀灭",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "铁勒延陀投奔瀛台檀灭",
+    "target": "铁勒延陀建立商队",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第二铁旅撤离北都城",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容被带离王宫",
+    "target": "白舒容目睹屠杀劫掠后的平民区",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "休国灭亡",
+    "target": "白舒容目睹屠杀劫掠后的平民区",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容目睹屠杀劫掠后的平民区",
+    "target": "青弦带白舒容到达龙渊阁入口",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第二铁旅登陆",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘杀吕鹰扬",
+    "target": "吕归尘突围北都城",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘突围北都城",
+    "target": "楼炎进入北都城",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘突围北都城",
+    "target": "野尘军成立",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "青阳部重回北都城",
+    "target": "李景荣到达海安",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "李景荣到达海安",
+    "target": "第一次风炎北伐",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "月亮为魅造型身体",
+    "target": "魅活动适应新身体",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "天启秘传勤王铁券",
+    "target": "嬴无翳称霸",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "太清羽乱",
+    "target": "燮皇朝成立",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白鹿颜冲击嬴无翳的府邸败亡",
+    "target": "项空月离开京都制防司",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "南淮劫囚案",
+    "target": "谢圭来大牢探望息衍",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬扬被拉杀",
+    "target": "苏瑾深祭祀姬扬",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "真颜部叛乱",
+    "target": "真颜部被灭族",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "栗筑来请云纹到沉默之厅见新人",
+    "target": "白舒容见到龙渊阁石像",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容见到龙渊阁石像",
+    "target": "白舒容参加第一次入阁引荐会",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕鹰扬将吕戈和吕归尘关在一起",
+    "target": "吕戈救出吕归尘",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛海部被灭",
+    "target": "瀛台寂不知所终",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "青阳朔北直捣北都",
+    "target": "青阳部重回北都城",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "冈无畏战死",
+    "target": "白眭斥全家聚在殿上",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白眭斥全家聚在殿上",
+    "target": "白舒容被带离王宫",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕贵觥继位",
+    "target": "第二次青瀛之战爆发",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "失踪的吕归尘归来",
+    "target": "吕归尘救父",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "拓跋山月与吕嵩会面订约",
+    "target": "吕归尘救父",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘救父",
+    "target": "吕归尘前往南淮",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "锁河会盟",
+    "target": "嬴无翳称霸",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅用冰晶咒核使月亮的心脏结冰",
+    "target": "月亮开启人类分身",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台白重回北荒",
+    "target": "第二次青瀛之战爆发",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白发鬼杀叶赫辉",
+    "target": "天罗刺杀苏晋安失败",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "魅飘走离开",
+    "target": "野尘军开始进攻毕止城",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白崇吉即位",
+    "target": "魏长亭离开军队",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第二铁旅登陆",
+    "target": "风虎骑兵败于铁浮屠",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风虎骑兵败于铁浮屠",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "彭千蠡自尽",
+    "target": "白鹿颜冲击嬴无翳的府邸败亡",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "绯红之夜",
+    "target": "白徵明登基",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "小满买碧酿春饮下",
+    "target": "小满撞洒云纹整壶桂花酒",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "铁勒延陀投奔瀛台檀灭",
+    "target": "瀛台寿被杀",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "嬴无翳离开天启",
+    "target": "殇阳关勤王战",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "嬴无翳离开天启",
+    "target": "嬴无翳回到离国",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂降服国剀",
+    "target": "瀛台寂即位",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "原映雪与顾小闲被杀",
+    "target": "白渝行入主太清宫",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "原启烈车队离开",
+    "target": "晟朝建立",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "小满在蓬山阁等待",
+    "target": "云纹到蓬山阁买桂花酒",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "朔北大败青阳",
+    "target": "豹狼之乱",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台询赴北都为质",
+    "target": "铁勒部与七姓瀛海结盟",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "铁勒部与七姓瀛海结盟",
+    "target": "瀛台寿瀛台青抢粮",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台檀灭继位",
+    "target": "瀛台寂出生",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "大望山之战",
+    "target": "第二次青瀛之战爆发",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "嬴无翳挟持喜帝",
+    "target": "嬴无翳称霸",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "秋虹直接攻击小满两次受阻",
+    "target": "小满杀死白余逃逸",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "青弦带白舒容到达龙渊阁入口",
+    "target": "青弦带白舒容穿过龙渊阁入口山洞",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "青弦带白舒容穿过龙渊阁入口山洞",
+    "target": "栗筑来请云纹到沉默之厅见新人",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕鹰扬暴露自己继承了青铜之血",
+    "target": "吕鹰扬将吕戈和吕归尘关在一起",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "小满杀死白余逃逸",
+    "target": "原启烈车队离开",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "原启烈的车队朝蓬山阁所在街道过来",
+    "target": "小满买碧酿春饮下",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "小满撞洒云纹整壶桂花酒",
+    "target": "小满与白余相认并试图行刺原启烈",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂驯服踏火马",
+    "target": "瀛台寂即位",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "龙襄与白苌决斗",
+    "target": "姬野与白苌决斗",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "姬野与白苌决斗",
+    "target": "休国灭亡",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕鹰扬设计杀死脱克勒家主人和斡赤斤家主人",
+    "target": "吕戈救出吕归尘",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕鹰扬设计杀死脱克勒家主人和斡赤斤家主人",
+    "target": "北都城陷入内斗",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "殇阳关勤王战",
+    "target": "嬴无翳回到离国",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "宛州成为商贸活动中心",
+    "target": "瀛台檀灭出生",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台檀灭出生",
+    "target": "瀛台寒回返回瀛棘部",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅兵临北都城下",
+    "target": "风炎第一铁旅与青阳部讲和",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅与青阳部讲和",
+    "target": "风炎第一铁旅班师回朝",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅与青阳部讲和",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "羽然接见翼罕",
+    "target": "翼天瞻向息衍道别",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "翼天瞻向息衍道别",
+    "target": "南淮劫囚案",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "翼天瞻向息衍道别",
+    "target": "息衍被囚",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容陷入成形的虚界",
+    "target": "云纹将白舒容救出虚界",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "南淮劫囚案",
+    "target": "豹狼之乱",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕贵觥继位",
+    "target": "舞裳妃重新修改瀛棘军制",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "舞裳妃重新修改瀛棘军制",
+    "target": "第二次青瀛之战爆发",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "野尘军攻破毕止城门",
+    "target": "冈无畏战死",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕嵩去世",
+    "target": "吕守愚继位",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂到达北荒",
+    "target": "瀛台寒回战死",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寒回战死",
+    "target": "瀛台寂即位",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白渝行入主太清宫",
+    "target": "百里恬自尽",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "井无攸派白舒容察看酒香",
+    "target": "白舒容在酒窖痛饮幽宴",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "白舒容在酒窖痛饮幽宴",
+    "target": "白舒容陷入成形的虚界",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "南淮劫囚案",
+    "target": "赢无翳要求谢玄尽力保息衍不死",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "李凌心试图营救叶正勋",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "莫十七在居所指点白舒容",
+    "target": "云纹离开房间遇到收集花汁的栗筑",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "小满与白余相认并试图行刺原启烈",
+    "target": "秋虹控制夸父与小满战斗",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "秋虹控制夸父与小满战斗",
+    "target": "秋虹直接攻击小满两次受阻",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第一铁旅兵临北都城下",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂到达北荒",
+    "target": "瀛台寒回召见瀛台寂",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂被软禁",
+    "target": "瀛台寒回召见瀛台寂",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寒回召见瀛台寂",
+    "target": "瀛台寒回战死",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "朔北大败青阳",
+    "target": "吕归尘率领青阳部最后的精锐与朔北决战",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘率领青阳部最后的精锐与朔北决战",
+    "target": "吕守愚派吕鹰扬谈判求和",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "李凌心布下风波阵",
+    "target": "风炎第一次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "煌极四十年",
+    "target": "阿堪提出生",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "风炎第二铁旅南归",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台寂即位",
+    "target": "吕贵觥继位",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "印明关战役",
+    "target": "风炎第二次北伐",
+    "relation": "BELONGS_TO",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "吕归尘被送往真颜部",
+    "target": "嬴无翳称霸",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "瀛台檀灭死亡",
+    "target": "古弥远提议瀛台寂北归",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "古弥远提议瀛台寂北归",
+    "target": "瀛台寂开始北归",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "宛州成为商贸活动中心",
+    "target": "白徵明登基",
+    "relation": "BEFORE",
+    "confidence": 1.0,
+    "evidence": ""
+  },
+  {
+    "source": "古弥远",
+    "target": "瀛台寂",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@古弥远"
+  },
+  {
+    "source": "古弥远",
+    "target": "白衣道",
+    "relation": "创立",
+    "confidence": 1.0,
+    "evidence": "LLM@古弥远"
+  },
+  {
+    "source": "古弥远",
+    "target": "辰月教",
+    "relation": "叛离",
+    "confidence": 1.0,
+    "evidence": "LLM@古弥远"
+  },
+  {
+    "source": "吕归尘",
+    "target": "吕嵩",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@吕归尘"
+  },
+  {
+    "source": "吕归尘",
+    "target": "木犁",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@吕归尘"
+  },
+  {
+    "source": "吕归尘",
+    "target": "翼天瞻",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@吕归尘"
+  },
+  {
+    "source": "吕归尘",
+    "target": "息衍",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@吕归尘"
+  },
+  {
+    "source": "吕归尘",
+    "target": "姬野",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@吕归尘"
+  },
+  {
+    "source": "吕归尘",
+    "target": "羽然",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@吕归尘"
+  },
+  {
+    "source": "瀛台寂",
+    "target": "瀛棘大君",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@瀛台寂"
+  },
+  {
+    "source": "瀛台寂",
+    "target": "蛮舞云罄",
+    "relation": "朋友/知己",
+    "confidence": 1.0,
+    "evidence": "LLM@瀛台寂"
+  },
+  {
+    "source": "吕守愚",
+    "target": "吕嵩",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "吕复",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "吕鹰扬",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "苏玛",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "吕豹隐",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "九王厄鲁大汗王",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "楼炎•蒙勒火儿•斡尔寒",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕守愚",
+    "target": "淳国洛子鄢",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@吕守愚"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "吕嵩·郭勒尔·帕苏尔",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "吕贺·贵木·帕苏尔",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "吕守愚·比莫干·帕苏尔",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "吕归尘·阿苏勒·帕苏尔",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "台戈尔大汗王",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "苏哈大汗王",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "格勒大汗王",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "楼炎·蒙勒火儿·斡尔寒",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "龙篱",
+    "relation": "支持者",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "亦护都·斡赤斤",
+    "relation": "同谋",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "吕鹰扬·旭达罕·帕苏尔",
+    "target": "斡根赤·脱克勒",
+    "relation": "同谋",
+    "confidence": 1.0,
+    "evidence": "LLM@吕鹰扬"
+  },
+  {
+    "source": "铁益·巴夯",
+    "target": "巴赫",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@巴夯"
+  },
+  {
+    "source": "铁益·巴夯",
+    "target": "巴鲁",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@巴夯"
+  },
+  {
+    "source": "铁益·巴夯",
+    "target": "巴扎",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@巴夯"
+  },
+  {
+    "source": "巴鲁",
+    "target": "吕归尘",
+    "relation": "伴当",
+    "confidence": 1.0,
+    "evidence": "LLM@巴夯"
+  },
+  {
+    "source": "巴扎",
+    "target": "吕归尘",
+    "relation": "伴当",
+    "confidence": 1.0,
+    "evidence": "LLM@巴夯"
+  },
+  {
+    "source": "向异翅",
+    "target": "鹤雪团",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@向异翅"
+  },
+  {
+    "source": "向异翅",
+    "target": "辰月教",
+    "relation": "成员",
+    "confidence": 1.0,
+    "evidence": "LLM@向异翅"
+  },
+  {
+    "source": "谢明依",
+    "target": "谢孤鸣",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@谢明依"
+  },
+  {
+    "source": "谢明依",
+    "target": "吕戈",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@谢明依"
+  },
+  {
+    "source": "谢明依",
+    "target": "吕戈",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@谢明依"
+  },
+  {
+    "source": "谢明依",
+    "target": "白清羽",
+    "relation": "敌对",
+    "confidence": 0.8,
+    "evidence": "LLM@谢明依"
+  },
+  {
+    "source": "白清羽",
+    "target": "胤仁帝",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@白清羽"
+  },
+  {
+    "source": "栾氏",
+    "target": "白清羽",
+    "relation": "母子",
+    "confidence": 1.0,
+    "evidence": "LLM@白清羽"
+  },
+  {
+    "source": "秋陌离",
+    "target": "白清羽",
+    "relation": "亲近之人",
+    "confidence": 1.0,
+    "evidence": "LLM@白清羽"
+  },
+  {
+    "source": "白慎之",
+    "target": "白清羽",
+    "relation": "兄弟/敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@白清羽"
+  },
+  {
+    "source": "公山虚",
+    "target": "白清羽",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@白清羽"
+  },
+  {
+    "source": "狮牙会众",
+    "target": "白清羽",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@白清羽"
+  },
+  {
+    "source": "李凌心",
+    "target": "胤仁帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@李凌心"
+  },
+  {
+    "source": "李凌心",
+    "target": "胤武帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@李凌心"
+  },
+  {
+    "source": "李凌心",
+    "target": "白清羽",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@李凌心"
+  },
+  {
+    "source": "李凌心",
+    "target": "苏瑾深",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@李凌心"
+  },
+  {
+    "source": "李凌心",
+    "target": "叶正勋",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@李凌心"
+  },
+  {
+    "source": "李凌心",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@李凌心"
+  },
+  {
+    "source": "公山虚",
+    "target": "辰月教",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@公山虚"
+  },
+  {
+    "source": "公山虚",
+    "target": "白清羽",
+    "relation": "教授",
+    "confidence": 1.0,
+    "evidence": "LLM@公山虚"
+  },
+  {
+    "source": "公山虚",
+    "target": "楚道石",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@公山虚"
+  },
+  {
+    "source": "姬扬",
+    "target": "白清羽",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "公山虚",
+    "target": "姬扬",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "李凌心",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "叶正勋",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "萧无陀",
+    "target": "姬扬",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@姬扬"
+  },
+  {
+    "source": "逊王阿堪提",
+    "target": "九煵部石斛",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "逊王阿堪提",
+    "target": "青阳部吕青阳",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "九煵部石斛",
+    "target": "逊王阿堪提",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "青阳部吕青阳",
+    "target": "逊王阿堪提",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "九煵部石斛",
+    "target": "青阳部吕青阳",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "古尔沁部落",
+    "target": "逊王阿堪提",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "尊格尔台大汗王古风尘",
+    "target": "逊王阿堪提",
+    "relation": "请求支援",
+    "confidence": 1.0,
+    "evidence": "LLM@绯红之夜"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "胤仁帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "胤武帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "白清羽",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "公山虚",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "李凌心",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "叶正勋",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瑾深"
+  },
+  {
+    "source": "苏瞬卿",
+    "target": "幽长吉",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "苏瞬卿",
+    "target": "幽长吉（名义上）",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "苏瞬卿",
+    "target": "苍云古齿剑",
+    "relation": "守护",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "苏瞬卿",
+    "target": "幽隐",
+    "relation": "保护",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "苏瞬卿",
+    "target": "息衍",
+    "relation": "暧昧关系",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "苏瞬卿",
+    "target": "百里景洪",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "幽隐",
+    "target": "苏瞬卿",
+    "relation": "轻蔑和厌恶",
+    "confidence": 1.0,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "息衍",
+    "target": "翼天瞻",
+    "relation": "盟友",
+    "confidence": 0.6,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "息衍",
+    "target": "苏瞬卿",
+    "relation": "保护",
+    "confidence": 0.8,
+    "evidence": "LLM@苏瞬卿"
+  },
+  {
+    "source": "牧云部",
+    "target": "穆如部",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@雪炽原之盟"
+  },
+  {
+    "source": "牧云雄疆",
+    "target": "牧云部",
+    "relation": "狼主",
+    "confidence": 1.0,
+    "evidence": "LLM@雪炽原之盟"
+  },
+  {
+    "source": "古风尘",
+    "target": "阿格阔达",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@古风尘"
+  },
+  {
+    "source": "阿堪提",
+    "target": "古风尘",
+    "relation": "宽恕",
+    "confidence": 1.0,
+    "evidence": "LLM@古风尘"
+  },
+  {
+    "source": "古风尘",
+    "target": "阿堪提",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@古风尘"
+  },
+  {
+    "source": "古风尘",
+    "target": "阿堪提",
+    "relation": "同路人",
+    "confidence": 1.0,
+    "evidence": "LLM@古风尘"
+  },
+  {
+    "source": "古风尘",
+    "target": "古伦俄",
+    "relation": "同路人",
+    "confidence": 1.0,
+    "evidence": "LLM@古风尘"
+  },
+  {
+    "source": "云容",
+    "target": "古风尘",
+    "relation": "恋人",
+    "confidence": 0.6,
+    "evidence": "LLM@古风尘"
+  },
+  {
+    "source": "叶正勋",
+    "target": "白清羽",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@叶正勋"
+  },
+  {
+    "source": "叶正勋",
+    "target": "苏瑾深",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@叶正勋"
+  },
+  {
+    "source": "叶正勋",
+    "target": "李凌心",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@叶正勋"
+  },
+  {
+    "source": "叶正勋",
+    "target": "姬扬",
+    "relation": "挚友",
+    "confidence": 1.0,
+    "evidence": "LLM@叶正勋"
+  },
+  {
+    "source": "叶正勋",
+    "target": "彭千蠡",
+    "relation": "妹夫",
+    "confidence": 1.0,
+    "evidence": "LLM@叶正勋"
+  },
+  {
+    "source": "吕戈",
+    "target": "吕贵觥•苏昆•帕苏尔",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "秋陌离•呼和娜仁•帕苏尔",
+    "relation": "母子",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "吕光•特图多•帕苏尔",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "吕贵彝•摩格勒•帕苏尔",
+    "relation": "叔叔",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "吕贵樽",
+    "relation": "叔叔",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "秋陌离•呼和娜仁•帕苏尔",
+    "target": "吕贵觥•苏昆•帕苏尔",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "楼薰•朵娜兰•斡尔寒",
+    "relation": "姻亲",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "盘鞑天神",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "吕戈",
+    "target": "胤武帝白清羽",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@吕戈"
+  },
+  {
+    "source": "彭千蠡",
+    "target": "风炎皇帝",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@彭千蠡"
+  },
+  {
+    "source": "彭千蠡",
+    "target": "叶正勋之妹",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@彭千蠡"
+  },
+  {
+    "source": "叶正勋",
+    "target": "彭千蠡之妻",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@彭千蠡"
+  },
+  {
+    "source": "彭千蠡",
+    "target": "梁轻侯",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@彭千蠡"
+  },
+  {
+    "source": "彭千蠡",
+    "target": "吕贵彝",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@彭千蠡"
+  },
+  {
+    "source": "彭千蠡",
+    "target": "嬴无翳",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@彭千蠡"
+  },
+  {
+    "source": "阿堪提",
+    "target": "阿甘达",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "阿堪提",
+    "target": "古伦俄",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "阿堪提",
+    "target": "古风尘",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "达罕",
+    "target": "阿堪提",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "萨剌兒",
+    "target": "阿堪提",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "石斛•烈阔台•粘八葛",
+    "target": "阿堪提",
+    "relation": "背叛",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "吕青阳•依马德•帕苏尔",
+    "target": "石斛•烈阔台•粘八葛",
+    "relation": "唆使背叛",
+    "confidence": 1.0,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "阿堪提",
+    "target": "辰月",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@阿堪提"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "东陆大胤王朝",
+    "relation": "质子",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "风炎皇帝白清羽",
+    "relation": "辅佐",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "斯达克城邦",
+    "relation": "城主",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "斯达克城邦",
+    "relation": "背叛",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "青阳大君吕归尘",
+    "relation": "老师",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "燮羽烈王姬野",
+    "relation": "老师",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "羽皇羽青岚",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "羽皇羽青岚",
+    "relation": "异性兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "公主羽然",
+    "relation": "保护",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "息衍",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "姬扬",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@翼天瞻"
+  },
+  {
+    "source": "幽长吉",
+    "target": "帝都廷尉",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@瞑龙驿馆血案"
+  },
+  {
+    "source": "幽长吉",
+    "target": "天驱",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@瞑龙驿馆血案"
+  },
+  {
+    "source": "姬惟诚",
+    "target": "姬扬",
+    "relation": "同父异母兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@姬惟诚"
+  },
+  {
+    "source": "姬惟诚",
+    "target": "姬承业",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@姬惟诚"
+  },
+  {
+    "source": "姬承业",
+    "target": "姬惟诚",
+    "relation": "儿子",
+    "confidence": 1.0,
+    "evidence": "LLM@姬惟诚"
+  },
+  {
+    "source": "仁帝白徵明",
+    "target": "姬惟诚",
+    "relation": "信任",
+    "confidence": 1.0,
+    "evidence": "LLM@姬惟诚"
+  },
+  {
+    "source": "羽然",
+    "target": "羽皇",
+    "relation": "父女",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "姬武神",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "羽然",
+    "relation": "救下",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "姬野",
+    "relation": "结识",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "吕归尘",
+    "relation": "结识",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "姬野",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "吕归尘",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "项空月",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "龙襄",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "羽然",
+    "target": "西门也静",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@羽然"
+  },
+  {
+    "source": "野尘军",
+    "target": "离国天驱军团",
+    "relation": "被收编为",
+    "confidence": 1.0,
+    "evidence": "LLM@九原易帜"
+  },
+  {
+    "source": "界明城",
+    "target": "四十三名天驱武士",
+    "relation": "带领",
+    "confidence": 1.0,
+    "evidence": "LLM@九原易帜"
+  },
+  {
+    "source": "界明城",
+    "target": "鹰骑军",
+    "relation": "成立",
+    "confidence": 1.0,
+    "evidence": "LLM@九原易帜"
+  },
+  {
+    "source": "牧云笙",
+    "target": "牧云勤",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "牧云寒",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "牧云陆",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "牧云合戈",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "牧云颜霜",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "牧云德",
+    "relation": "表兄",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "穆如寒江",
+    "relation": "朋友&宿敌",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "盼兮",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "平烟",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "牧云笙",
+    "target": "云未平",
+    "relation": "儿子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云笙"
+  },
+  {
+    "source": "穆如寒江",
+    "target": "穆如槊",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如寒江"
+  },
+  {
+    "source": "穆如槊",
+    "target": "穆如寒江",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如寒江"
+  },
+  {
+    "source": "穆如夫人",
+    "target": "穆如寒江",
+    "relation": "母亲",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如寒江"
+  },
+  {
+    "source": "苏语凝",
+    "target": "穆如寒江",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如寒江"
+  },
+  {
+    "source": "牧云笙",
+    "target": "穆如寒江",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如寒江"
+  },
+  {
+    "source": "百里长青",
+    "target": "百里莫言",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@百里长青"
+  },
+  {
+    "source": "百里长青",
+    "target": "皇帝",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@百里长青"
+  },
+  {
+    "source": "姬昀璁",
+    "target": "牧云笙",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@姬昀璁"
+  },
+  {
+    "source": "姬昀璁",
+    "target": "牧云笙",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昀璁"
+  },
+  {
+    "source": "姬昀璁",
+    "target": "牧云笙",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昀璁"
+  },
+  {
+    "source": "姬昀璁",
+    "target": "牧云笙",
+    "relation": "疑似暗恋",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昀璁"
+  },
+  {
+    "source": "姬昀璁",
+    "target": "大晟",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昀璁"
+  },
+  {
+    "source": "白舜",
+    "target": "白补之",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@白舜"
+  },
+  {
+    "source": "白舜",
+    "target": "安平君",
+    "relation": "丈夫",
+    "confidence": 1.0,
+    "evidence": "LLM@白舜"
+  },
+  {
+    "source": "白舜",
+    "target": "白小舟",
+    "relation": "女儿",
+    "confidence": 1.0,
+    "evidence": "LLM@白舜"
+  },
+  {
+    "source": "冈无畏",
+    "target": "休国",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@冈无畏"
+  },
+  {
+    "source": "古月衣",
+    "target": "冈无畏",
+    "relation": "敬重",
+    "confidence": 1.0,
+    "evidence": "LLM@冈无畏"
+  },
+  {
+    "source": "冈无忌",
+    "target": "冈无畏",
+    "relation": "兄弟",
+    "confidence": 0.8,
+    "evidence": "LLM@冈无畏"
+  },
+  {
+    "source": "古月衣",
+    "target": "晋北侯雷千叶",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@古月衣"
+  },
+  {
+    "source": "古月衣",
+    "target": "晋北侯雷千叶",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@古月衣"
+  },
+  {
+    "source": "古月衣",
+    "target": "李长根",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@古月衣"
+  },
+  {
+    "source": "古月衣",
+    "target": "战友（未命名）",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@古月衣"
+  },
+  {
+    "source": "华碧海",
+    "target": "公山虚",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "雷碧成",
+    "target": "华碧海",
+    "relation": "师兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "山碧空",
+    "target": "华碧海",
+    "relation": "师兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "项空月",
+    "target": "翼霖",
+    "relation": "老师",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "翼霖",
+    "target": "项空月",
+    "relation": "学生",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "华碧海",
+    "target": "云晰·勒古·柏木尔",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "华碧海",
+    "target": "翼天瞻",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@华碧海"
+  },
+  {
+    "source": "姬昌夜",
+    "target": "姬谦正",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬昌夜",
+    "target": "姬野",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬谦正",
+    "target": "姬昌夜",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬谦正",
+    "target": "姬野",
+    "relation": "儿子",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬谦正",
+    "target": "姬昌夜的母亲",
+    "relation": "妻子",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬昌夜的母亲",
+    "target": "姬谦正",
+    "relation": "丈夫",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬昌夜",
+    "target": "姬野",
+    "relation": "效忠",
+    "confidence": 0.6,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬昌夜",
+    "target": "姬野",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬昌夜",
+    "target": "德妃的侍女",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "德妃的侍女",
+    "target": "德妃",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "德妃",
+    "target": "姬昌夜",
+    "relation": "丈夫",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬昌夜",
+    "target": "贵妃",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@姬昌夜"
+  },
+  {
+    "source": "姬野",
+    "target": "姬谦正",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬谦正",
+    "target": "姬野",
+    "relation": "父",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬谦正",
+    "target": "姬昌夜",
+    "relation": "子",
+    "confidence": 0.8,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬谦正",
+    "target": "姬澜",
+    "relation": "祖父",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬澜",
+    "target": "姬野",
+    "relation": "孙子",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬扬",
+    "target": "姬野",
+    "relation": "曾祖",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬野",
+    "target": "姬扬",
+    "relation": "曾孙",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬谦正",
+    "target": "光禄太后",
+    "relation": "母子",
+    "confidence": 0.6,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬野",
+    "target": "雷心月",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬野",
+    "target": "吕归尘",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "姬野",
+    "target": "嬴无翳",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@姬野"
+  },
+  {
+    "source": "敖毅川",
+    "target": "敖太奚",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "敖太奚",
+    "target": "敖太泉",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "梁秋颂",
+    "target": "淳国",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "梁秋颂",
+    "target": "敖太奚",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "梁秋颂",
+    "target": "敖太泉",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "萧元礼",
+    "target": "淳国",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "叶鸿尘",
+    "target": "梁秋颂",
+    "relation": "私会",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "华烨",
+    "target": "敖太泉",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "梁秋颂",
+    "target": "离国",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "梁秋颂",
+    "target": "青阳大王子比莫干",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "敖之润",
+    "target": "敖太泉",
+    "relation": "叔侄",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "梁秋颂",
+    "target": "敖之润",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "雷碧城",
+    "target": "梁秋颂",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@梁秋颂"
+  },
+  {
+    "source": "山碧空",
+    "target": "公山虚",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@山碧空"
+  },
+  {
+    "source": "山碧空",
+    "target": "雷碧成",
+    "relation": "师兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@山碧空"
+  },
+  {
+    "source": "山碧空",
+    "target": "华碧海",
+    "relation": "师兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@山碧空"
+  },
+  {
+    "source": "山碧空",
+    "target": "项空月",
+    "relation": "师兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@山碧空"
+  },
+  {
+    "source": "山碧空",
+    "target": "白子禅",
+    "relation": "徒弟",
+    "confidence": 1.0,
+    "evidence": "LLM@山碧空"
+  },
+  {
+    "source": "山碧空",
+    "target": "桑都鲁哈音",
+    "relation": "徒弟",
+    "confidence": 1.0,
+    "evidence": "LLM@山碧空"
+  },
+  {
+    "source": "西门也静",
+    "target": "羽族老人",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "西门也静",
+    "target": "姬野",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "姬野",
+    "target": "西门也静",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "吕归尘",
+    "target": "西门也静",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "龙襄",
+    "target": "西门也静",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "项空月",
+    "target": "西门也静",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "羽然",
+    "target": "西门也静",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@西门也静"
+  },
+  {
+    "source": "胤成帝",
+    "target": "喜帝白鹿颜",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "胤成帝",
+    "target": "长公主白凌波",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "喜帝白鹿颜",
+    "target": "胤成帝",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "喜帝白鹿颜",
+    "target": "长公主白凌波",
+    "relation": "姐妹",
+    "confidence": 0.8,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "长公主白凌波",
+    "target": "胤成帝",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "长公主白凌波",
+    "target": "喜帝白鹿颜",
+    "relation": "兄弟",
+    "confidence": 0.8,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "胤成帝",
+    "target": "白毅",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@胤成帝"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "离国候",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "嬴无妄",
+    "relation": "弑兄夺位",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "秋络",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "天驱武士",
+    "relation": "师徒",
+    "confidence": 0.8,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "张博",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "谢玄",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "苏元朗",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "白鹿颜",
+    "relation": "敌对",
+    "confidence": 0.8,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "成帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "雷碧城",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "姬野",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴玉",
+    "target": "嬴无翳",
+    "relation": "父女",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "嬴玉",
+    "target": "姬野",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无翳"
+  },
+  {
+    "source": "幽长吉",
+    "target": "百里景洪的侄女",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@幽长吉"
+  },
+  {
+    "source": "幽长吉",
+    "target": "苏舜卿",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@幽长吉"
+  },
+  {
+    "source": "幽隐",
+    "target": "幽长吉",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@幽长吉"
+  },
+  {
+    "source": "百里景洪",
+    "target": "幽长吉",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@幽长吉"
+  },
+  {
+    "source": "百里景洪",
+    "target": "百里景洪的侄女",
+    "relation": "婚姻",
+    "confidence": 0.6,
+    "evidence": "LLM@幽长吉"
+  },
+  {
+    "source": "百里景洪",
+    "target": "幽隐",
+    "relation": "收养",
+    "confidence": 1.0,
+    "evidence": "LLM@幽长吉"
+  },
+  {
+    "source": "墨先生",
+    "target": "牧云栾",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@墨先生"
+  },
+  {
+    "source": "墨先生",
+    "target": "牧云德",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@墨先生"
+  },
+  {
+    "source": "牧云德",
+    "target": "墨先生",
+    "relation": "傀儡",
+    "confidence": 1.0,
+    "evidence": "LLM@墨先生"
+  },
+  {
+    "source": "牧云德",
+    "target": "牧云栾",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云德"
+  },
+  {
+    "source": "牧云德",
+    "target": "牧云笙",
+    "relation": "堂兄",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云德"
+  },
+  {
+    "source": "牧云德",
+    "target": "墨先生",
+    "relation": "师父",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云德"
+  },
+  {
+    "source": "牧云勤",
+    "target": "牧云寒",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云勤",
+    "target": "牧云陆",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云勤",
+    "target": "牧云笙",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云勤",
+    "target": "牧云合戈",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云勤",
+    "target": "南枯皇后",
+    "relation": "婚姻",
+    "confidence": 0.8,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云勤",
+    "target": "银容",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云勤",
+    "target": "牧云栾",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云勤"
+  },
+  {
+    "source": "牧云严霜",
+    "target": "靖王牧云诚",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "牧云诚",
+    "target": "端明帝牧云勤",
+    "relation": "兄长",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "牧云诚",
+    "target": "牧云寒",
+    "relation": "侄子",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "牧云严霜",
+    "target": "牧云寒",
+    "relation": "同驻扎北疆",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "牧云严霜",
+    "target": "硕风和叶",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "牧云严霜",
+    "target": "硕风和叶",
+    "relation": "俘虏",
+    "confidence": 1.0,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "硕风和叶",
+    "target": "牧云严霜",
+    "relation": "心仪对象",
+    "confidence": 0.8,
+    "evidence": "LLM@牧云严霜"
+  },
+  {
+    "source": "穆如槊",
+    "target": "穆如寒江",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如槊"
+  },
+  {
+    "source": "穆如寒江",
+    "target": "穆如槊",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@穆如槊"
+  },
+  {
+    "source": "南枯月漓",
+    "target": "南枯皇后",
+    "relation": "姑侄女",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "南枯皇后",
+    "target": "南枯月漓",
+    "relation": "侄女",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "南枯月漓",
+    "target": "南枯萁",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "南枯萁",
+    "target": "南枯月漓",
+    "relation": "女儿",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "南枯月漓",
+    "target": "牧云陆",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "牧云陆",
+    "target": "南枯月漓",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "南枯月漓",
+    "target": "苏语凝",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "苏语凝",
+    "target": "南枯月漓",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@南枯月漓"
+  },
+  {
+    "source": "硕风和叶",
+    "target": "硕风达",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@硕风和叶"
+  },
+  {
+    "source": "硕风和叶",
+    "target": "龙格丹朱",
+    "relation": "母子",
+    "confidence": 1.0,
+    "evidence": "LLM@硕风和叶"
+  },
+  {
+    "source": "硕风和叶",
+    "target": "牧云寒",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@硕风和叶"
+  },
+  {
+    "source": "硕风和叶",
+    "target": "牧云严霜",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@硕风和叶"
+  },
+  {
+    "source": "硕风和叶",
+    "target": "右金八部",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@硕风和叶"
+  },
+  {
+    "source": "苏语凝",
+    "target": "苏成章",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@苏语凝"
+  },
+  {
+    "source": "苏语凝",
+    "target": "穆如寒江",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@苏语凝"
+  },
+  {
+    "source": "苏语凝",
+    "target": "牧云陆",
+    "relation": "暗恋对象",
+    "confidence": 1.0,
+    "evidence": "LLM@苏语凝"
+  },
+  {
+    "source": "苏语凝",
+    "target": "南枯月漓",
+    "relation": "情敌",
+    "confidence": 1.0,
+    "evidence": "LLM@苏语凝"
+  },
+  {
+    "source": "苏语凝",
+    "target": "苹烟",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@苏语凝"
+  },
+  {
+    "source": "牧云笙",
+    "target": "盼兮",
+    "relation": "婚姻/恋爱关系",
+    "confidence": 1.0,
+    "evidence": "LLM@盼兮"
+  },
+  {
+    "source": "白发老者",
+    "target": "牧云笙",
+    "relation": "献宝给",
+    "confidence": 1.0,
+    "evidence": "LLM@盼兮"
+  },
+  {
+    "source": "牧云勤",
+    "target": "盼兮",
+    "relation": "下旨烧死",
+    "confidence": 1.0,
+    "evidence": "LLM@盼兮"
+  },
+  {
+    "source": "牧云德",
+    "target": "盼兮",
+    "relation": "抢占先机得到",
+    "confidence": 1.0,
+    "evidence": "LLM@盼兮"
+  },
+  {
+    "source": "牧云笙",
+    "target": "盼兮",
+    "relation": "帮助/救",
+    "confidence": 1.0,
+    "evidence": "LLM@盼兮"
+  },
+  {
+    "source": "风畅婷",
+    "target": "牧云笙与盼兮相见",
+    "relation": "帮助",
+    "confidence": 1.0,
+    "evidence": "LLM@盼兮"
+  },
+  {
+    "source": "瀛台寂",
+    "target": "愤虢候瀛台白",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "愤虢候瀛台白",
+    "target": "瀛棘",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "愤虢候瀛台白",
+    "target": "赤蛮三",
+    "relation": "命令",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "连重治",
+    "target": "联盟杂兵二万余人",
+    "relation": "率领",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "愤虢候",
+    "target": "一千士兵",
+    "relation": "率军",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "铁狼王",
+    "target": "四万瀛棘精锐",
+    "relation": "率军",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "左骖",
+    "target": "狼骑",
+    "relation": "率领",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "瀛台白",
+    "target": "武威卫",
+    "relation": "率军",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "铁勒延陀",
+    "target": "弛狼精锐",
+    "relation": "率领",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "贺拔那颜",
+    "target": "数百死士",
+    "relation": "带领",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "蛮舞云罄",
+    "target": "蛮舞部落叶护",
+    "relation": "密令",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "蛮舞部落叶护",
+    "target": "瀛棘",
+    "relation": "结盟",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "青阳王吕贵觥",
+    "target": "十四万盟军",
+    "relation": "率领",
+    "confidence": 1.0,
+    "evidence": "LLM@大望山之战"
+  },
+  {
+    "source": "各部落",
+    "target": "阿络卡",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@河络文明制度成熟"
+  },
+  {
+    "source": "苏行",
+    "target": "阿络卡",
+    "relation": "受命于",
+    "confidence": 1.0,
+    "evidence": "LLM@河络文明制度成熟"
+  },
+  {
+    "source": "第一代移民部落",
+    "target": "河络",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@人类与河络首次发生冲突"
+  },
+  {
+    "source": "河络部落长老们",
+    "target": "第一次部落会议",
+    "relation": "召开",
+    "confidence": 1.0,
+    "evidence": "LLM@人类与河络首次发生冲突"
+  },
+  {
+    "source": "北邙山评议会",
+    "target": "第一次部落会议",
+    "relation": "前身是",
+    "confidence": 1.0,
+    "evidence": "LLM@人类与河络首次发生冲突"
+  },
+  {
+    "source": "晁帝",
+    "target": "羽人贵族",
+    "relation": "赐姓",
+    "confidence": 1.0,
+    "evidence": "LLM@星瀚大典"
+  },
+  {
+    "source": "晁高帝",
+    "target": "雪氏",
+    "relation": "故意舍弃",
+    "confidence": 1.0,
+    "evidence": "LLM@星瀚大典"
+  },
+  {
+    "source": "晁高帝",
+    "target": "羽皇（即羽氏一族）",
+    "relation": "将官职赐予",
+    "confidence": 1.0,
+    "evidence": "LLM@星瀚大典"
+  },
+  {
+    "source": "晁帝",
+    "target": "河络",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@地中三海形成"
+  },
+  {
+    "source": "河络",
+    "target": "晁朝驻军",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@地中三海形成"
+  },
+  {
+    "source": "阿络卡",
+    "target": "真神",
+    "relation": "怀疑对象",
+    "confidence": 1.0,
+    "evidence": "LLM@叛离真神的迁徙"
+  },
+  {
+    "source": "夫环",
+    "target": "无直接人物对比但可理解为与《北邙古卷》相对比",
+    "relation": "地位上升",
+    "confidence": 1.0,
+    "evidence": "LLM@叛离真神的迁徙"
+  },
+  {
+    "source": "河络",
+    "target": "夫环",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@叛离真神的迁徙"
+  },
+  {
+    "source": "河络",
+    "target": "真神",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@叛离真神的迁徙"
+  },
+  {
+    "source": "云氏羽人",
+    "target": "蛮族",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@灭云关建立"
+  },
+  {
+    "source": "蛮族",
+    "target": "灭云关",
+    "relation": "建造",
+    "confidence": 1.0,
+    "evidence": "LLM@灭云关建立"
+  },
+  {
+    "source": "夸父",
+    "target": "蛮族",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@夸蛮战争开始"
+  },
+  {
+    "source": "夸父部落",
+    "target": "朔北部",
+    "relation": "联盟",
+    "confidence": 0.8,
+    "evidence": "LLM@夸蛮战争开始"
+  },
+  {
+    "source": "蛮族",
+    "target": "羽人",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@烟霜十八年"
+  },
+  {
+    "source": "野雨",
+    "target": "羽人陆军",
+    "relation": "隶属于",
+    "confidence": 1.0,
+    "evidence": "LLM@烟霜十八年"
+  },
+  {
+    "source": "锦大风",
+    "target": "羽人陆军",
+    "relation": "隶属于",
+    "confidence": 1.0,
+    "evidence": "LLM@烟霜十八年"
+  },
+  {
+    "source": "幽笛甲弋",
+    "target": "羽人陆军",
+    "relation": "隶属于",
+    "confidence": 1.0,
+    "evidence": "LLM@烟霜十八年"
+  },
+  {
+    "source": "赤岚",
+    "target": "羽人陆军",
+    "relation": "隶属于",
+    "confidence": 1.0,
+    "evidence": "LLM@烟霜十八年"
+  },
+  {
+    "source": "羽朝",
+    "target": "杉右城",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@羽人海盗官办"
+  },
+  {
+    "source": "杉右城",
+    "target": "羽朝",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@羽人海盗官办"
+  },
+  {
+    "source": "鹤雪团",
+    "target": "蛮族将领",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@羽人海盗官办"
+  },
+  {
+    "source": "华族诸侯",
+    "target": "羽人",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@羽人海盗官办"
+  },
+  {
+    "source": "胤帝",
+    "target": "河络王国",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@胤军攻破河络王国"
+  },
+  {
+    "source": "华族",
+    "target": "胤朝",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@胤军攻破河络王国"
+  },
+  {
+    "source": "河络",
+    "target": "华族",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@胤军攻破河络王国"
+  },
+  {
+    "source": "姬野",
+    "target": "中州",
+    "relation": "统一",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "燮王",
+    "target": "淮安",
+    "relation": "派遣使者",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "燮军",
+    "target": "真都军队",
+    "relation": "击败",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "燮军",
+    "target": "商",
+    "relation": "攻占",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "燮军",
+    "target": "青石军",
+    "relation": "交战",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "山民",
+    "target": "青石坝子门",
+    "relation": "撤退",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "界明城",
+    "target": "铁浮屠",
+    "relation": "率领军队袭击",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "路牵机",
+    "target": "燮军",
+    "relation": "投降",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "尚慕舟",
+    "target": "燮军",
+    "relation": "拒绝投降",
+    "confidence": 1.0,
+    "evidence": "LLM@青石之战"
+  },
+  {
+    "source": "夫环",
+    "target": "真神",
+    "relation": "反思和忏悔对象",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "阿络卡",
+    "target": "夫环的反思和忏悔",
+    "relation": "地位重新确立原因",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "阿络卡们",
+    "target": "装备优势丧失和体型劣势凸现",
+    "relation": "战术转变原因",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "河络族",
+    "target": "远程攻击和大覆盖范围的大型作战机械",
+    "relation": "战术核心",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "胤军",
+    "target": "河络的新战术",
+    "relation": "牺牲品",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "河络族",
+    "target": "胤军",
+    "relation": "对手",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "人族军队",
+    "target": "雁返湖大战",
+    "relation": "全军覆没原因",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "河络族",
+    "target": "雁返湖大战",
+    "relation": "受到重创原因",
+    "confidence": 1.0,
+    "evidence": "LLM@雁返湖大战"
+  },
+  {
+    "source": "吕归尘",
+    "target": "青阳部",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "姬野",
+    "target": "吕归尘",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "百里景洪",
+    "target": "息衍",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "百里景洪",
+    "target": "百里嬛",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "吕归尘",
+    "target": "百里嬛",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "拓跋山月",
+    "target": "吕归尘",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "百里煜",
+    "target": "吕归尘",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@南淮劫囚案"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "谢玄",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "楚卫公",
+    "target": "女主",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "楚卫国",
+    "target": "白毅",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "淳国",
+    "target": "华烨",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "下唐国",
+    "target": "息衍",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "楚卫国",
+    "target": "诸侯联军",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "淳国",
+    "target": "诸侯联军",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "下唐国",
+    "target": "诸侯联军",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "诸侯联军",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "白毅",
+    "target": "小舟公主",
+    "relation": "婚姻",
+    "confidence": 0.8,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "息衍",
+    "target": "吕归尘",
+    "relation": "师徒",
+    "confidence": 0.6,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "息衍",
+    "target": "姬野",
+    "relation": "师徒",
+    "confidence": 0.6,
+    "evidence": "LLM@殇阳关勤王战"
+  },
+  {
+    "source": "项空月",
+    "target": "公山虚",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "启示之君",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "雷碧城",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "山碧空",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "华碧海",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "幽长吉",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "喜帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "叶雍容",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "嬴无翳",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "白毅",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "息衍",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "姬野",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "成帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "吕归尘",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "羽然",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "项空月",
+    "target": "龙襄",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@项空月"
+  },
+  {
+    "source": "息衍",
+    "target": "息氏分家",
+    "relation": "出身于",
+    "confidence": 1.0,
+    "evidence": "LLM@息衍"
+  },
+  {
+    "source": "息衍",
+    "target": "白毅",
+    "relation": "并称",
+    "confidence": 1.0,
+    "evidence": "LLM@息衍"
+  },
+  {
+    "source": "息衍",
+    "target": "武殿都指挥使",
+    "relation": "拜为",
+    "confidence": 1.0,
+    "evidence": "LLM@息衍"
+  },
+  {
+    "source": "息衍",
+    "target": "姬野",
+    "relation": "师徒关系",
+    "confidence": 1.0,
+    "evidence": "LLM@息衍"
+  },
+  {
+    "source": "息衍",
+    "target": "吕归尘",
+    "relation": "师徒关系",
+    "confidence": 1.0,
+    "evidence": "LLM@息衍"
+  },
+  {
+    "source": "息衍",
+    "target": "息辕",
+    "relation": "叔父",
+    "confidence": 1.0,
+    "evidence": "LLM@息衍"
+  },
+  {
+    "source": "姬扬",
+    "target": "辰月之龙",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "蛮族十户长",
+    "target": "辰月",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "姬扬",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "苏瑾深",
+    "target": "翼天瞻",
+    "relation": "同学",
+    "confidence": 1.0,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "公山虚",
+    "target": "辰月",
+    "relation": "敌对",
+    "confidence": 0.8,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "三百余名天驱",
+    "target": "天驱组织",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "唐湘",
+    "target": "姬扬",
+    "relation": "同僚",
+    "confidence": 0.6,
+    "evidence": "LLM@印明关战役"
+  },
+  {
+    "source": "白煌",
+    "target": "白胤",
+    "relation": "堂弟",
+    "confidence": 1.0,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "白煌",
+    "target": "大胤",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "白煌",
+    "target": "吴显",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "白煌",
+    "target": "天启",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "敖青",
+    "target": "上代敖氏家主",
+    "relation": "婚姻",
+    "confidence": 0.6,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "敖青",
+    "target": "淳国国君",
+    "relation": "婚姻",
+    "confidence": 0.6,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "敖青",
+    "target": "大胤皇后",
+    "relation": "婚姻",
+    "confidence": 0.6,
+    "evidence": "LLM@白煌"
+  },
+  {
+    "source": "月亮",
+    "target": "秋虹",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@月亮 (彩虹的尽头)"
+  },
+  {
+    "source": "月亮",
+    "target": "魅",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@月亮 (彩虹的尽头)"
+  },
+  {
+    "source": "月亮",
+    "target": "分身",
+    "relation": "创造",
+    "confidence": 1.0,
+    "evidence": "LLM@月亮 (彩虹的尽头)"
+  },
+  {
+    "source": "秋虹",
+    "target": "辰月教的秘术师和长门修会的石武者",
+    "relation": "被杀死",
+    "confidence": 1.0,
+    "evidence": "LLM@月亮 (彩虹的尽头)"
+  },
+  {
+    "source": "吕破海·格勒·帕苏尔",
+    "target": "台戈尔大汗王",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@吕破海"
+  },
+  {
+    "source": "吕破海·格勒·帕苏尔",
+    "target": "苏哈大汗王",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@吕破海"
+  },
+  {
+    "source": "吕破海·格勒·帕苏尔",
+    "target": "吕嵩·郭勒尔",
+    "relation": "弟弟",
+    "confidence": 1.0,
+    "evidence": "LLM@吕破海"
+  },
+  {
+    "source": "皇帝",
+    "target": "龙应氏",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "子虚",
+    "target": "《典龙》",
+    "relation": "著书",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "皇帝",
+    "target": "《典龙》",
+    "relation": "阅读",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "牧氏",
+    "target": "真龙",
+    "relation": "豢养",
+    "confidence": 0.8,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "子虚",
+    "target": "龙应氏",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "皇帝",
+    "target": "子虚",
+    "relation": "处斩",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "龙应氏",
+    "target": "皇帝",
+    "relation": "唆使",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "龙应氏",
+    "target": "子虚",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@贲帝索龙"
+  },
+  {
+    "source": "古玛",
+    "target": "惜风库玛",
+    "relation": "伙伴",
+    "confidence": 1.0,
+    "evidence": "LLM@古玛"
+  },
+  {
+    "source": "墨染",
+    "target": "安达瑞尔芬斯家族",
+    "relation": "来自家族",
+    "confidence": 1.0,
+    "evidence": "LLM@墨染"
+  },
+  {
+    "source": "墨染",
+    "target": "凝羽飞行",
+    "relation": "拥有能力",
+    "confidence": 1.0,
+    "evidence": "LLM@墨染"
+  },
+  {
+    "source": "墨染",
+    "target": "吟舞施展秘术",
+    "relation": "擅长技能",
+    "confidence": 1.0,
+    "evidence": "LLM@墨染"
+  },
+  {
+    "source": "墨染",
+    "target": "传说之箭",
+    "relation": "获得物品",
+    "confidence": 1.0,
+    "evidence": "LLM@墨染"
+  },
+  {
+    "source": "墨染",
+    "target": "《九州不幻想》虚拟编辑",
+    "relation": "成为角色",
+    "confidence": 1.0,
+    "evidence": "LLM@墨染"
+  },
+  {
+    "source": "假汤若林",
+    "target": "汤若林",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@假汤若林"
+  },
+  {
+    "source": "假汤若林",
+    "target": "南鱼",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@假汤若林"
+  },
+  {
+    "source": "茳勤",
+    "target": "妹妹",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@茳勤"
+  },
+  {
+    "source": "茳勤",
+    "target": "经家大少爷",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@茳勤"
+  },
+  {
+    "source": "茳勤",
+    "target": "血翼军",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@茳勤"
+  },
+  {
+    "source": "茳图阖",
+    "target": "陆良羽",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@茳图阖"
+  },
+  {
+    "source": "茳图阖",
+    "target": "血翼军",
+    "relation": "首领",
+    "confidence": 1.0,
+    "evidence": "LLM@茳图阖"
+  },
+  {
+    "source": "经世常",
+    "target": "君无行",
+    "relation": "拜访",
+    "confidence": 1.0,
+    "evidence": "LLM@经世常"
+  },
+  {
+    "source": "经世常",
+    "target": "纬翔空",
+    "relation": "拒绝建议",
+    "confidence": 1.0,
+    "evidence": "LLM@经世常"
+  },
+  {
+    "source": "经世常",
+    "target": "士兵",
+    "relation": "被抓捕",
+    "confidence": 1.0,
+    "evidence": "LLM@经世常"
+  },
+  {
+    "source": "经世常",
+    "target": "云轻瑶",
+    "relation": "被救下",
+    "confidence": 1.0,
+    "evidence": "LLM@经世常"
+  },
+  {
+    "source": "君无行",
+    "target": "云轻瑶",
+    "relation": "弟子",
+    "confidence": 1.0,
+    "evidence": "LLM@君无行"
+  },
+  {
+    "source": "君无行",
+    "target": "纬苍然",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@君无行"
+  },
+  {
+    "source": "君无行",
+    "target": "雷冰",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@君无行"
+  },
+  {
+    "source": "君无行",
+    "target": "丘韵",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@君无行"
+  },
+  {
+    "source": "洪方",
+    "target": "楚国使团",
+    "relation": "随军医官于",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "洪方",
+    "target": "天牢",
+    "relation": "被扣押于",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "洪方",
+    "target": "沐闲歌",
+    "relation": "逃亡途中遇见",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "洪方",
+    "target": "南鱼",
+    "relation": "受委托替疗伤",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "洪方",
+    "target": "阳胜",
+    "relation": "挟持了村长",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "洪方",
+    "target": "羽族村庄的村民",
+    "relation": "负责看守和管理村民",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "洪方",
+    "target": "沐沉语",
+    "relation": "受委托带回",
+    "confidence": 1.0,
+    "evidence": "LLM@洪方"
+  },
+  {
+    "source": "雷冰",
+    "target": "纬苍然",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@雷冰"
+  },
+  {
+    "source": "雷冰",
+    "target": "纬翔空",
+    "relation": "母子",
+    "confidence": 1.0,
+    "evidence": "LLM@雷冰"
+  },
+  {
+    "source": "纬翔空",
+    "target": "雷冰",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@雷冰"
+  },
+  {
+    "source": "雷冰",
+    "target": "君无行",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@雷冰"
+  },
+  {
+    "source": "楝岳",
+    "target": "某女性",
+    "relation": "婚姻/青梅竹马",
+    "confidence": 1.0,
+    "evidence": "LLM@楝岳"
+  },
+  {
+    "source": "楝岳",
+    "target": "某贵族",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@楝岳"
+  },
+  {
+    "source": "楝岳",
+    "target": "旷辉",
+    "relation": "战友",
+    "confidence": 1.0,
+    "evidence": "LLM@楝岳"
+  },
+  {
+    "source": "陆良羽",
+    "target": "段先生",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@陆良羽"
+  },
+  {
+    "source": "陆良羽",
+    "target": "血翼军叛乱",
+    "relation": "召集人",
+    "confidence": 1.0,
+    "evidence": "LLM@陆良羽"
+  },
+  {
+    "source": "陆良羽",
+    "target": "血翼军",
+    "relation": "首领之一",
+    "confidence": 1.0,
+    "evidence": "LLM@陆良羽"
+  },
+  {
+    "source": "骆韬",
+    "target": "抢劫杀人犯",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@骆韬"
+  },
+  {
+    "source": "骆韬",
+    "target": "鹤居夷",
+    "relation": "主人",
+    "confidence": 1.0,
+    "evidence": "LLM@骆韬"
+  },
+  {
+    "source": "鹤居夷",
+    "target": "骆韬",
+    "relation": "家奴",
+    "confidence": 1.0,
+    "evidence": "LLM@骆韬"
+  },
+  {
+    "source": "沐沉语",
+    "target": "沐闲歌",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@沐沉语"
+  },
+  {
+    "source": "沐沉语",
+    "target": "南鱼",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@沐沉语"
+  },
+  {
+    "source": "沐闲歌",
+    "target": "沐沉语",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@沐闲歌"
+  },
+  {
+    "source": "沐闲歌",
+    "target": "南鱼",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@沐闲歌"
+  },
+  {
+    "source": "南鱼",
+    "target": "南鱼师父",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "沐闲歌",
+    "relation": "婚姻/恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "汤若林",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "假汤若林",
+    "relation": "敌对",
+    "confidence": 0.6,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "沐沉语",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "楚国使团成员",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "阳胜",
+    "relation": "盟友",
+    "confidence": 0.6,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "天惊翼",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼",
+    "target": "云仲非",
+    "relation": "盟友",
+    "confidence": 0.8,
+    "evidence": "LLM@南鱼"
+  },
+  {
+    "source": "南鱼师父",
+    "target": "南鱼",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼师父"
+  },
+  {
+    "source": "南鱼师父",
+    "target": "汤若林",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼师父"
+  },
+  {
+    "source": "南鱼师父",
+    "target": "羽腾林",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼师父"
+  },
+  {
+    "source": "南鱼师父",
+    "target": "云仲非",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@南鱼师父"
+  },
+  {
+    "source": "阳墨",
+    "target": "血翼",
+    "relation": "敌对",
+    "confidence": 0.8,
+    "evidence": "LLM@阳墨"
+  },
+  {
+    "source": "阳墨",
+    "target": "羽族叛军",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@阳墨"
+  },
+  {
+    "source": "阳墨",
+    "target": "阳胜",
+    "relation": "兄弟/姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@阳墨"
+  },
+  {
+    "source": "阳墨",
+    "target": "阳胜",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@阳墨"
+  },
+  {
+    "source": "阳胜",
+    "target": "阳氏",
+    "relation": "家主",
+    "confidence": 1.0,
+    "evidence": "LLM@阳胜"
+  },
+  {
+    "source": "阳胜",
+    "target": "人族",
+    "relation": "受恩惠于",
+    "confidence": 1.0,
+    "evidence": "LLM@阳胜"
+  },
+  {
+    "source": "阳胜",
+    "target": "南鱼",
+    "relation": "收留",
+    "confidence": 1.0,
+    "evidence": "LLM@阳胜"
+  },
+  {
+    "source": "阳胜",
+    "target": "阳墨的煽动",
+    "relation": "拒绝",
+    "confidence": 1.0,
+    "evidence": "LLM@阳胜"
+  },
+  {
+    "source": "阳胜",
+    "target": "阳墨",
+    "relation": "堂弟",
+    "confidence": 1.0,
+    "evidence": "LLM@阳胜"
+  },
+  {
+    "source": "翼宁安",
+    "target": "宁州诸城邦统治者",
+    "relation": "君臣",
+    "confidence": 0.8,
+    "evidence": "LLM@翼宁安"
+  },
+  {
+    "source": "翼宁安",
+    "target": "羽族其他成员",
+    "relation": "君臣",
+    "confidence": 0.6,
+    "evidence": "LLM@翼宁安"
+  },
+  {
+    "source": "羽崇",
+    "target": "纬翔空",
+    "relation": "下属",
+    "confidence": 1.0,
+    "evidence": "LLM@羽崇"
+  },
+  {
+    "source": "纬翔空",
+    "target": "羽崇",
+    "relation": "上司",
+    "confidence": 1.0,
+    "evidence": "LLM@羽崇"
+  },
+  {
+    "source": "羽腾林",
+    "target": "羽族神器钥匙",
+    "relation": "持有者",
+    "confidence": 1.0,
+    "evidence": "LLM@羽腾林"
+  },
+  {
+    "source": "羽腾林",
+    "target": "南鱼",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@羽腾林"
+  },
+  {
+    "source": "羽腾林",
+    "target": "沐闲歌",
+    "relation": "搏杀",
+    "confidence": 1.0,
+    "evidence": "LLM@羽腾林"
+  },
+  {
+    "source": "云轻瑶",
+    "target": "君无行",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@云轻瑶"
+  },
+  {
+    "source": "纬翔空",
+    "target": "秋落",
+    "relation": "朋友",
+    "confidence": 0.8,
+    "evidence": "LLM@云轻瑶"
+  },
+  {
+    "source": "云轻瑶",
+    "target": "纬翔空",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@云轻瑶"
+  },
+  {
+    "source": "云轻瑶",
+    "target": "君无行",
+    "relation": "效忠",
+    "confidence": 0.6,
+    "evidence": "LLM@云轻瑶"
+  },
+  {
+    "source": "云仲非",
+    "target": "沐闲歌",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@云仲非"
+  },
+  {
+    "source": "云仲非",
+    "target": "南鱼",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@云仲非"
+  },
+  {
+    "source": "秋落",
+    "target": "秋雁",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@秋落"
+  },
+  {
+    "source": "萨特拉",
+    "target": "阳胜",
+    "relation": "村民",
+    "confidence": 1.0,
+    "evidence": "LLM@萨特拉"
+  },
+  {
+    "source": "萨特拉",
+    "target": "阳墨",
+    "relation": "激发精神力者",
+    "confidence": 1.0,
+    "evidence": "LLM@萨特拉"
+  },
+  {
+    "source": "檀天明",
+    "target": "妻",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@檀天明"
+  },
+  {
+    "source": "檀天明",
+    "target": "女儿",
+    "relation": "父子/父女",
+    "confidence": 1.0,
+    "evidence": "LLM@檀天明"
+  },
+  {
+    "source": "汤若林",
+    "target": "南鱼",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@汤若林"
+  },
+  {
+    "source": "汤若林",
+    "target": "假汤若林",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@汤若林"
+  },
+  {
+    "source": "天恒与",
+    "target": "天惊翼",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@天恒与"
+  },
+  {
+    "source": "天惊翼",
+    "target": "天恒与",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@天惊翼"
+  },
+  {
+    "source": "天惊翼",
+    "target": "沐沉语",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@天惊翼"
+  },
+  {
+    "source": "天惊翼",
+    "target": "那个东西",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@天惊翼"
+  },
+  {
+    "source": "纬苍然",
+    "target": "雷冰",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@纬苍然"
+  },
+  {
+    "source": "纬苍然",
+    "target": "纬翔空",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@纬苍然"
+  },
+  {
+    "source": "纬苍然",
+    "target": "君无行",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@纬苍然"
+  },
+  {
+    "source": "纬翔空",
+    "target": "纬苍然",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@纬翔空"
+  },
+  {
+    "source": "纬翔空",
+    "target": "雷冰",
+    "relation": "母子",
+    "confidence": 1.0,
+    "evidence": "LLM@纬翔空"
+  },
+  {
+    "source": "纬翔空",
+    "target": "云轻瑶",
+    "relation": "恋人",
+    "confidence": 1.0,
+    "evidence": "LLM@纬翔空"
+  },
+  {
+    "source": "雪寒",
+    "target": "鹤南山",
+    "relation": "研究伙伴",
+    "confidence": 1.0,
+    "evidence": "LLM@雪寒"
+  },
+  {
+    "source": "雪寒",
+    "target": "多位羽族顶尖秘术师",
+    "relation": "共同研究者",
+    "confidence": 1.0,
+    "evidence": "LLM@雪寒"
+  },
+  {
+    "source": "班扎烈",
+    "target": "比莫干",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@班扎烈"
+  },
+  {
+    "source": "吕鹰扬",
+    "target": "比莫干",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@班扎烈"
+  },
+  {
+    "source": "贵木",
+    "target": "比莫干",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@班扎烈"
+  },
+  {
+    "source": "班扎烈",
+    "target": "比莫干",
+    "relation": "保护对象",
+    "confidence": 1.0,
+    "evidence": "LLM@班扎烈"
+  },
+  {
+    "source": "英氏夫人",
+    "target": "木犁",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@英氏夫人"
+  },
+  {
+    "source": "英氏夫人",
+    "target": "吕归尘",
+    "relation": "照顾",
+    "confidence": 1.0,
+    "evidence": "LLM@英氏夫人"
+  },
+  {
+    "source": "英氏夫人",
+    "target": "苏玛",
+    "relation": "保护",
+    "confidence": 1.0,
+    "evidence": "LLM@英氏夫人"
+  },
+  {
+    "source": "程重晋",
+    "target": "胤成帝",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@程重晋"
+  },
+  {
+    "source": "程重晋",
+    "target": "华烨",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@程重晋"
+  },
+  {
+    "source": "程重晋",
+    "target": "白绫波",
+    "relation": "提拔者",
+    "confidence": 1.0,
+    "evidence": "LLM@程重晋"
+  },
+  {
+    "source": "赤浩年",
+    "target": "胤成帝",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@赤浩年"
+  },
+  {
+    "source": "赤浩年",
+    "target": "百里景洪",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@赤浩年"
+  },
+  {
+    "source": "吕归尘",
+    "target": "赤浩年",
+    "relation": "保护对象",
+    "confidence": 1.0,
+    "evidence": "LLM@赤浩年"
+  },
+  {
+    "source": "丹胡",
+    "target": "台戈尔大汗王",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@丹胡"
+  },
+  {
+    "source": "丹胡",
+    "target": "阿苏勒（吕归尘）",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@丹胡"
+  },
+  {
+    "source": "丹胡",
+    "target": "苏玛（龙格凝）",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@丹胡"
+  },
+  {
+    "source": "丹胡",
+    "target": "比莫干（吕守愚）",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@丹胡"
+  },
+  {
+    "source": "德秋",
+    "target": "息衍",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@德秋"
+  },
+  {
+    "source": "德秋",
+    "target": "息辕",
+    "relation": "上级",
+    "confidence": 0.8,
+    "evidence": "LLM@德秋"
+  },
+  {
+    "source": "莫卢",
+    "target": "百里景洪",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@莫卢"
+  },
+  {
+    "source": "莫卢",
+    "target": "息衍",
+    "relation": "同僚",
+    "confidence": 1.0,
+    "evidence": "LLM@莫卢"
+  },
+  {
+    "source": "木亥阳",
+    "target": "大风帐",
+    "relation": "统领",
+    "confidence": 1.0,
+    "evidence": "LLM@木亥阳"
+  },
+  {
+    "source": "木亥阳",
+    "target": "吕归尘",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@木亥阳"
+  },
+  {
+    "source": "木亥阳",
+    "target": "比莫干",
+    "relation": "接受命令",
+    "confidence": 1.0,
+    "evidence": "LLM@木亥阳"
+  },
+  {
+    "source": "木亥阳",
+    "target": "木犁",
+    "relation": "驰援",
+    "confidence": 1.0,
+    "evidence": "LLM@木亥阳"
+  },
+  {
+    "source": "木亥阳",
+    "target": "吕归尘",
+    "relation": "跟随",
+    "confidence": 1.0,
+    "evidence": "LLM@木亥阳"
+  },
+  {
+    "source": "彭连云",
+    "target": "幽隐",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "彭连云",
+    "target": "方起召",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "彭连云",
+    "target": "雷云正柯",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "彭连云",
+    "target": "叶正鸿",
+    "relation": "朋友",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "彭连云",
+    "target": "吕归尘",
+    "relation": "敌视",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "彭连云",
+    "target": "羽然",
+    "relation": "敌视",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "彭连云",
+    "target": "姬野",
+    "relation": "敌视",
+    "confidence": 1.0,
+    "evidence": "LLM@彭连云"
+  },
+  {
+    "source": "苏哈",
+    "target": "吕戈",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@苏哈"
+  },
+  {
+    "source": "苏哈",
+    "target": "吕嵩",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@苏哈"
+  },
+  {
+    "source": "苏哈",
+    "target": "阿苏勒",
+    "relation": "侄子",
+    "confidence": 1.0,
+    "evidence": "LLM@苏哈"
+  },
+  {
+    "source": "苏哈",
+    "target": "吕守愚",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@苏哈"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "楼炎·蒙勒火儿·斡尔寒",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "吕嵩",
+    "relation": "妹夫",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "比莫干",
+    "relation": "外甥",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "吕归尘",
+    "relation": "外甥",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "铁由",
+    "relation": "外甥",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "旭达罕",
+    "relation": "外甥",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "贵木",
+    "relation": "外甥",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "勒摩",
+    "relation": "妹妹",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "山碧空",
+    "relation": "合作",
+    "confidence": 1.0,
+    "evidence": "LLM@呼都鲁汗"
+  },
+  {
+    "source": "拓跋山月",
+    "target": "百里景洪",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@拓跋山月"
+  },
+  {
+    "source": "拓跋山月",
+    "target": "息衍",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@拓跋山月"
+  },
+  {
+    "source": "铁颜",
+    "target": "巴夯",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@铁颜"
+  },
+  {
+    "source": "铁颜",
+    "target": "铁叶",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@铁颜"
+  },
+  {
+    "source": "铁颜",
+    "target": "阿苏勒",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@铁颜"
+  },
+  {
+    "source": "铁颜",
+    "target": "铁益·巴夯·积拉多",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@铁颜"
+  },
+  {
+    "source": "铁颜",
+    "target": "铁晋·巴赫·积拉多",
+    "relation": "叔叔",
+    "confidence": 1.0,
+    "evidence": "LLM@铁颜"
+  },
+  {
+    "source": "铁颜",
+    "target": "弘吉剌",
+    "relation": "儿子",
+    "confidence": 1.0,
+    "evidence": "LLM@铁颜"
+  },
+  {
+    "source": "呼玛",
+    "target": "钦达翰王",
+    "relation": "主仆",
+    "confidence": 1.0,
+    "evidence": "LLM@呼玛"
+  },
+  {
+    "source": "呼玛",
+    "target": "阿苏勒",
+    "relation": "奶娘",
+    "confidence": 1.0,
+    "evidence": "LLM@呼玛"
+  },
+  {
+    "source": "呼玛",
+    "target": "郭勒尔",
+    "relation": "主仆",
+    "confidence": 1.0,
+    "evidence": "LLM@呼玛"
+  },
+  {
+    "source": "呼玛",
+    "target": "巴夯",
+    "relation": "同僚/同事",
+    "confidence": 0.8,
+    "evidence": "LLM@呼玛"
+  },
+  {
+    "source": "呼玛",
+    "target": "侧阏氏",
+    "relation": "同僚/同事",
+    "confidence": 1.0,
+    "evidence": "LLM@呼玛"
+  },
+  {
+    "source": "呼玛",
+    "target": "比莫干",
+    "relation": "主仆",
+    "confidence": 0.6,
+    "evidence": "LLM@呼玛"
+  },
+  {
+    "source": "铁叶",
+    "target": "巴夯",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@铁叶"
+  },
+  {
+    "source": "铁叶",
+    "target": "铁颜",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@铁叶"
+  },
+  {
+    "source": "铁叶",
+    "target": "阿苏勒",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@铁叶"
+  },
+  {
+    "source": "铁叶",
+    "target": "弘吉剌",
+    "relation": "叔侄",
+    "confidence": 1.0,
+    "evidence": "LLM@铁叶"
+  },
+  {
+    "source": "华茗",
+    "target": "华烨",
+    "relation": "义子",
+    "confidence": 1.0,
+    "evidence": "LLM@华茗"
+  },
+  {
+    "source": "华茗",
+    "target": "华烨",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@华茗"
+  },
+  {
+    "source": "斡根赤·脱克勒",
+    "target": "钦达瀚王",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@斡根赤·脱克勒"
+  },
+  {
+    "source": "斡根赤·脱克勒",
+    "target": "亦户都·斡赤斤",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@斡根赤·脱克勒"
+  },
+  {
+    "source": "斡根赤·脱克勒",
+    "target": "吕守愚",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@斡根赤·脱克勒"
+  },
+  {
+    "source": "斡根赤·脱克勒",
+    "target": "吕鹰扬",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@斡根赤·脱克勒"
+  },
+  {
+    "source": "柯烈的",
+    "target": "吕归尘",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@柯烈的"
+  },
+  {
+    "source": "天罗刺客",
+    "target": "柯烈的",
+    "relation": "带领",
+    "confidence": 1.0,
+    "evidence": "LLM@柯烈的"
+  },
+  {
+    "source": "亦户都·斡赤斤",
+    "target": "吕守愚",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@亦户都·斡赤斤"
+  },
+  {
+    "source": "亦户都·斡赤斤",
+    "target": "吕鹰扬",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@亦户都·斡赤斤"
+  },
+  {
+    "source": "亦户都·斡赤斤",
+    "target": "斡根赤·脱克勒",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@亦户都·斡赤斤"
+  },
+  {
+    "source": "亦户都·斡赤斤",
+    "target": "钦达瀚王",
+    "relation": "效忠",
+    "confidence": 0.8,
+    "evidence": "LLM@亦户都·斡赤斤"
+  },
+  {
+    "source": "嬴无妄",
+    "target": "离侯",
+    "relation": "父子",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无妄"
+  },
+  {
+    "source": "嬴无妄",
+    "target": "嬴无翳",
+    "relation": "兄弟",
+    "confidence": 1.0,
+    "evidence": "LLM@嬴无妄"
+  },
+  {
+    "source": "雷碧城",
+    "target": "胤成帝",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "雷碧城",
+    "target": "离国",
+    "relation": "国师",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "雷碧城",
+    "target": "白凌波",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "雷碧城",
+    "target": "息衍",
+    "relation": "对手",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "雷碧城",
+    "target": "白毅",
+    "relation": "对手",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "嬴无翳",
+    "target": "雷碧城",
+    "relation": "国主",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "谢玄",
+    "target": "雷碧城",
+    "relation": "同僚",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "山碧空",
+    "target": "雷碧城",
+    "relation": "师兄",
+    "confidence": 1.0,
+    "evidence": "LLM@雷碧城"
+  },
+  {
+    "source": "李桐",
+    "target": "嬴无翳",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@李桐"
+  },
+  {
+    "source": "李桐",
+    "target": "柳闻止",
+    "relation": "并称",
+    "confidence": 1.0,
+    "evidence": "LLM@李桐"
+  },
+  {
+    "source": "龙格泯",
+    "target": "龙格真煌",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@龙格泯"
+  },
+  {
+    "source": "龙格泯",
+    "target": "龙格沁",
+    "relation": "姐姐",
+    "confidence": 1.0,
+    "evidence": "LLM@龙格泯"
+  },
+  {
+    "source": "龙格泯",
+    "target": "龙格凝",
+    "relation": "妹妹",
+    "confidence": 1.0,
+    "evidence": "LLM@龙格泯"
+  },
+  {
+    "source": "龙篱",
+    "target": "比莫干",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@龙篱"
+  },
+  {
+    "source": "龙篱",
+    "target": "辰月",
+    "relation": "雇主",
+    "confidence": 1.0,
+    "evidence": "LLM@龙篱"
+  },
+  {
+    "source": "龙篱",
+    "target": "旭达罕",
+    "relation": "遵从命令",
+    "confidence": 1.0,
+    "evidence": "LLM@龙篱"
+  },
+  {
+    "source": "楼苏·勒摩·斡尔寒",
+    "target": "楼炎·蒙勒火儿·斡尔寒",
+    "relation": "女儿",
+    "confidence": 1.0,
+    "evidence": "LLM@楼苏·勒摩·斡尔寒"
+  },
+  {
+    "source": "阿苏勒",
+    "target": "楼苏·勒摩·斡尔寒",
+    "relation": "母亲",
+    "confidence": 1.0,
+    "evidence": "LLM@楼苏·勒摩·斡尔寒"
+  },
+  {
+    "source": "郭勒尔",
+    "target": "楼苏·勒摩·斡尔寒",
+    "relation": "丈夫",
+    "confidence": 1.0,
+    "evidence": "LLM@楼苏·勒摩·斡尔寒"
+  },
+  {
+    "source": "呼玛",
+    "target": "楼苏·勒摩·斡尔寒",
+    "relation": "奴仆",
+    "confidence": 1.0,
+    "evidence": "LLM@楼苏·勒摩·斡尔寒"
+  },
+  {
+    "source": "楼炎·蒙勒火儿·斡尔寒",
+    "target": "郭勒尔",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@楼炎.蒙勒火儿.斡尔寒"
+  },
+  {
+    "source": "楼炎·蒙勒火儿·斡尔寒",
+    "target": "楼苏·勒摩·斡尔寒",
+    "relation": "女儿",
+    "confidence": 1.0,
+    "evidence": "LLM@楼炎.蒙勒火儿.斡尔寒"
+  },
+  {
+    "source": "楼苏·勒摩·斡尔寒",
+    "target": "阿苏勒/旭达罕/贵木",
+    "relation": "母亲",
+    "confidence": 1.0,
+    "evidence": "LLM@楼炎.蒙勒火儿.斡尔寒"
+  },
+  {
+    "source": "楼炎·蒙勒火儿·斡尔寒",
+    "target": "呼都鲁汗",
+    "relation": "儿子",
+    "confidence": 1.0,
+    "evidence": "LLM@楼炎.蒙勒火儿.斡尔寒"
+  },
+  {
+    "source": "呼都鲁汗",
+    "target": "楼炎·蒙勒火儿·斡尔寒",
+    "relation": "父亲",
+    "confidence": 1.0,
+    "evidence": "LLM@楼炎.蒙勒火儿.斡尔寒"
+  },
+  {
+    "source": "路方同",
+    "target": "吕归尘",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@路方同"
+  },
+  {
+    "source": "路方同",
+    "target": "百里煜",
+    "relation": "师徒",
+    "confidence": 1.0,
+    "evidence": "LLM@路方同"
+  },
+  {
+    "source": "百里景洪",
+    "target": "路方同",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@路方同"
+  },
+  {
+    "source": "陆子俞",
+    "target": "郭勒尔",
+    "relation": "患者",
+    "confidence": 0.6,
+    "evidence": "LLM@陆子俞"
+  },
+  {
+    "source": "陆子俞",
+    "target": "阿苏勒",
+    "relation": "患者",
+    "confidence": 0.6,
+    "evidence": "LLM@陆子俞"
+  },
+  {
+    "source": "路仲凯",
+    "target": "白瞬",
+    "relation": "君臣",
+    "confidence": 1.0,
+    "evidence": "LLM@路仲凯"
+  },
+  {
+    "source": "路仲凯",
+    "target": "白毅",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@路仲凯"
+  },
+  {
+    "source": "洛子鄢",
+    "target": "比莫干",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@洛子鄢"
+  },
+  {
+    "source": "洛子鄢",
+    "target": "梁秋颂",
+    "relation": "国主",
+    "confidence": 1.0,
+    "evidence": "LLM@洛子鄢"
+  },
+  {
+    "source": "吕舜·玛耶·帕苏尔",
+    "target": "吕戈",
+    "relation": "姐妹",
+    "confidence": 1.0,
+    "evidence": "LLM@吕舜·玛耶·帕苏尔"
+  },
+  {
+    "source": "吕舜·玛耶·帕苏尔",
+    "target": "白清羽",
+    "relation": "婚姻",
+    "confidence": 1.0,
+    "evidence": "LLM@吕舜·玛耶·帕苏尔"
+  },
+  {
+    "source": "马鲁康祖",
+    "target": "马鲁康祖的母亲",
+    "relation": "母子",
+    "confidence": 1.0,
+    "evidence": "LLM@马鲁康祖"
+  },
+  {
+    "source": "马鲁康祖",
+    "target": "翼天瞻",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@马鲁康祖"
+  },
+  {
+    "source": "马鲁康祖",
+    "target": "古莫·斯达克",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@马鲁康祖"
+  },
+  {
+    "source": "马鲁康祖",
+    "target": "息衍",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@马鲁康祖"
+  },
+  {
+    "source": "马鲁康祖",
+    "target": "幽长吉",
+    "relation": "盟友",
+    "confidence": 1.0,
+    "evidence": "LLM@马鲁康祖"
+  },
+  {
+    "source": "马求桐",
+    "target": "吕归尘",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@马求桐"
+  },
+  {
+    "source": "马求桐",
+    "target": "百里煜",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@马求桐"
+  },
+  {
+    "source": "白毅",
+    "target": "胤成帝",
+    "relation": "效忠",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "白毅",
+    "target": "息衍",
+    "relation": "好友",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "白毅",
+    "target": "嬴无翳",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "楚卫国公",
+    "target": "白毅",
+    "relation": "相送",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "楚卫国公",
+    "target": "白毅",
+    "relation": "恳求",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "小舟公主",
+    "target": "楚卫国公",
+    "relation": "女儿",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "小舟公主",
+    "target": "楚卫国大将军",
+    "relation": "学生",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "白毅",
+    "target": "小舟公主",
+    "relation": "保护",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "雷碧城",
+    "target": "白毅",
+    "relation": "敌对",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "翼天瞻",
+    "target": "白毅",
+    "relation": "会面",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "息衍",
+    "target": "白毅",
+    "relation": "会面",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  },
+  {
+    "source": "古月衣",
+    "target": "白毅",
+    "relation": "会面",
+    "confidence": 1.0,
+    "evidence": "LLM@白毅"
+  }
+]

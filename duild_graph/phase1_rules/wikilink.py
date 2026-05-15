@@ -8,8 +8,8 @@ from __future__ import annotations
 
 import re
 
-from core.models import WikiPage, Relation, KnowledgeGraph
-from core.interfaces import Extractor
+from duild_graph.core.models import WikiPage, Relation, KnowledgeGraph
+from duild_graph.core.interfaces import Extractor
 
 _WIKILINK_RE = re.compile(r'\[\[([^\]|#]+)(?:\|[^\]]+)?\]\]')
 
