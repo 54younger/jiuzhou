@@ -1,97 +1,160 @@
 import * as THREE from 'three';
+import { LineMaterial } from 'three/addons/lines/LineMaterial.js';
+import { LineSegments2 } from 'three/addons/lines/LineSegments2.js';
+import { LineSegmentsGeometry } from 'three/addons/lines/LineSegmentsGeometry.js';
 
-const CATEGORY_STYLES = {
-  skeleton: { color: 0xffffff, opacity: 0.9 },
-  emotion:  { color: 0x4fc3f7, opacity: 0.65 },
-  weak:     { color: 0x888899, opacity: 0.18 },
+import {
+  SPREAD, EDGE_WIDTHS, EDGE_OPACITY,
+  COLOR_EDGE_SKELETON, COLOR_EDGE_WEAK, COLOR_EDGE_DIM,
+  COLOR_EDGE_ALLY, COLOR_EDGE_HOSTILE, COLOR_EDGE_WARM,
+} from './constants.js';
+
+const DEFAULT_WIDTHS = EDGE_WIDTHS;
+const BASE_OPACITY   = EDGE_OPACITY;
+
+const SEGMENTS     = 12;
+const SEG_PER_EDGE = SEGMENTS - 1;
+
+const FOCUS_COLOR = {
+  skeleton: new THREE.Color(COLOR_EDGE_SKELETON),
+  weak:     new THREE.Color(COLOR_EDGE_WEAK),
 };
+
+const DIM_EDGE_COLOR = new THREE.Color(COLOR_EDGE_DIM);
 
 const EMOTION_COLORS = {
-  ally:    new THREE.Color(0x4fc3f7),
-  hostile: new THREE.Color(0xff5252),
-  warm:    new THREE.Color(0xf48fb1),
+  ally:    new THREE.Color(COLOR_EDGE_ALLY),
+  hostile: new THREE.Color(COLOR_EDGE_HOSTILE),
+  warm:    new THREE.Color(COLOR_EDGE_WARM),
 };
 
-const ALLY_RELS = new Set(['盟友', '效忠', '朋友/知己', '战友', '同僚', '同僚/同事']);
+const ALLY_RELS    = new Set(['盟友', '效忠', '朋友/知己', '战友', '同僚', '同僚/同事']);
 const HOSTILE_RELS = new Set(['敌对', '敌视', '对手', '弑兄夺位', '搏杀', '情敌']);
 
 function getEmotionColor(relation) {
-  if (ALLY_RELS.has(relation)) return EMOTION_COLORS.ally;
+  if (ALLY_RELS.has(relation))    return EMOTION_COLORS.ally;
   if (HOSTILE_RELS.has(relation)) return EMOTION_COLORS.hostile;
   return EMOTION_COLORS.warm;
 }
 
-function buildCurvePoints(p1, p2, segments = 12) {
-  const mid = new THREE.Vector3().addVectors(p1, p2).multiplyScalar(0.5);
+function buildCurvePoints(p1, p2, segments = SEGMENTS) {
+  const mid     = new THREE.Vector3().addVectors(p1, p2).multiplyScalar(0.5);
   const outward = mid.clone().normalize().multiplyScalar(mid.length() * 0.15);
   mid.add(outward);
-  const curve = new THREE.QuadraticBezierCurve3(p1, mid, p2);
-  return curve.getPoints(segments);
+  return new THREE.QuadraticBezierCurve3(p1, mid, p2).getPoints(segments);
+}
+
+// Write one segment's colors into the flat array (start rgb + end rgb = 6 values)
+function writeSegColor(arr, offset, c) {
+  arr[offset]     = c.r; arr[offset + 1] = c.g; arr[offset + 2] = c.b;
+  arr[offset + 3] = c.r; arr[offset + 4] = c.g; arr[offset + 5] = c.b;
 }
 
 export function buildEdgeMeshes(nodes, edges, scene) {
   const nodePos = new Map();
-  nodes.forEach(n => nodePos.set(n.id, new THREE.Vector3(n.x, n.y, n.z)));
+  nodes.forEach(n => nodePos.set(n.id, new THREE.Vector3(n.x * SPREAD, n.y * SPREAD, n.z * SPREAD)));
 
-  const groups = { skeleton: [], emotion: [], weak: [] };
-
+  // Group raw edges by category, keeping source/target for focus queries
+  const catEdges = { weak: [] };
   edges.forEach(e => {
-    const p1 = nodePos.get(e.source);
-    const p2 = nodePos.get(e.target);
+    const p1 = nodePos.get(e.source), p2 = nodePos.get(e.target);
     if (!p1 || !p2) return;
-    const cat = e.category || 'weak';
-    const pts = buildCurvePoints(p1, p2);
-    groups[cat].push({ pts, relation: e.relation, source: e.source, target: e.target });
+    if ((e.category || 'weak') === 'weak') {
+      catEdges.weak.push({ pts: buildCurvePoints(p1, p2),
+                           relation: e.relation,
+                           source: e.source, target: e.target });
+    }
   });
 
-  const meshes = {};
+  const meshes    = {};
+  const materials = {};
+  // Per-category: the mutable color buffer + per-edge metadata
+  const catData   = {};
+  const res = new THREE.Vector2(window.innerWidth, window.innerHeight);
 
-  Object.entries(groups).forEach(([cat, edgeList]) => {
-    if (edgeList.length === 0) return;
+  Object.entries(catEdges).forEach(([cat, edgeList]) => {
+    if (!edgeList.length) return;
 
-    const style = CATEGORY_STYLES[cat];
-    const positions = [];
-    const colors = [];
+    const numSegs  = edgeList.length * SEG_PER_EDGE;
+    const posArr   = new Float32Array(numSegs * 6);
+    const colorArr = new Float32Array(numSegs * 6);
+    const edgeMeta = [];   // { source, target, baseColor, colorOffset }
+    const isEmotion = cat === 'emotion';
+    let posOff = 0;
 
-    edgeList.forEach(({ pts, relation }) => {
-      const ec = cat === 'emotion' ? getEmotionColor(relation) : null;
-      for (let i = 0; i < pts.length - 1; i++) {
-        positions.push(pts[i].x, pts[i].y, pts[i].z);
-        positions.push(pts[i + 1].x, pts[i + 1].y, pts[i + 1].z);
-        if (ec) {
-          colors.push(ec.r, ec.g, ec.b);
-          colors.push(ec.r, ec.g, ec.b);
-        }
+    edgeList.forEach((e, ei) => {
+      const baseColor   = isEmotion ? getEmotionColor(e.relation) : FOCUS_COLOR[cat];
+      const colorOffset = ei * SEG_PER_EDGE * 6;
+      edgeMeta.push({ source: e.source, target: e.target, baseColor, colorOffset });
+
+      for (let i = 0; i < SEG_PER_EDGE; i++) {
+        const a = e.pts[i], b = e.pts[i + 1];
+        posArr[posOff++] = a.x; posArr[posOff++] = a.y; posArr[posOff++] = a.z;
+        posArr[posOff++] = b.x; posArr[posOff++] = b.y; posArr[posOff++] = b.z;
+        writeSegColor(colorArr, colorOffset + i * 6, baseColor);
       }
     });
 
-    const geo = new THREE.BufferGeometry();
-    geo.setAttribute('position', new THREE.Float32BufferAttribute(positions, 3));
+    const geo = new LineSegmentsGeometry();
+    geo.setPositions(posArr);
+    geo.setColors(colorArr, THREE.DynamicDrawUsage);
 
-    const mat = new THREE.LineBasicMaterial({
-      color: style.color,
-      opacity: style.opacity,
-      transparent: true,
-      depthWrite: false,
+    // Keep reference to the underlying interleaved buffer for incremental updates
+    const colorBuf = geo.attributes.instanceColorStart.data;
+    catData[cat]   = { colorArr, colorBuf, edgeMeta };
+
+    const mat  = new LineMaterial({
+      linewidth:    DEFAULT_WIDTHS[cat],
+      opacity:      BASE_OPACITY[cat],
+      transparent:  true,
+      depthWrite:   false,
+      resolution:   res,
+      vertexColors: true,
     });
-
-    if (cat === 'emotion' && colors.length > 0) {
-      geo.setAttribute('color', new THREE.Float32BufferAttribute(colors, 3));
-      mat.vertexColors = true;
-    }
-
-    const line = new THREE.LineSegments(geo, mat);
+    const line = new LineSegments2(geo, mat);
     line.renderOrder = -1;
     scene.add(line);
-    meshes[cat] = line;
+    meshes[cat]    = line;
+    materials[cat] = mat;
   });
 
-  return { meshes, groups };
-}
+  function updateEdgeWidth(multiplier) {
+    Object.entries(materials).forEach(([cat, mat]) => {
+      mat.linewidth = DEFAULT_WIDTHS[cat] * multiplier;
+    });
+  }
 
-export function updateEdgeVisibility(meshes, state) {
-  const { showWeak, showSkeleton, showEmotion } = state;
-  if (meshes.weak) meshes.weak.visible = showWeak;
-  if (meshes.skeleton) meshes.skeleton.visible = showSkeleton;
-  if (meshes.emotion) meshes.emotion.visible = showEmotion;
+  function onResize(w, h) { res.set(w, h); }
+
+  /**
+   * Re-colour all edges based on focus state.
+   *
+   * focusNodeSet — Set of node IDs that are currently "in focus".
+   *   null  → no filter active; all edges use their base colours.
+   *   Set   → edges whose BOTH endpoints are in the set get base colour;
+   *            all other edges get DIM_EDGE_COLOR.
+   *
+   * toggles — { showSkeleton, showEmotion, showWeak }
+   */
+  function updateEdgeColors(focusNodeSet, { showSkeleton = true, showEmotion = true, showWeak = true } = {}) {
+    const catVisible = { skeleton: showSkeleton, emotion: showEmotion, weak: showWeak };
+
+    Object.entries(catData).forEach(([cat, { colorArr, colorBuf, edgeMeta }]) => {
+      if (meshes[cat]) meshes[cat].visible = catVisible[cat];
+      if (!catVisible[cat]) return;
+
+      edgeMeta.forEach(({ source, target, baseColor, colorOffset }) => {
+        const focused = focusNodeSet === null
+          || (focusNodeSet.has(source) && focusNodeSet.has(target));
+        const color = focused ? baseColor : DIM_EDGE_COLOR;
+        for (let i = 0; i < SEG_PER_EDGE; i++) {
+          writeSegColor(colorArr, colorOffset + i * 6, color);
+        }
+      });
+
+      colorBuf.needsUpdate = true;
+    });
+  }
+
+  return { meshes, updateEdgeWidth, onResize, updateEdgeColors };
 }

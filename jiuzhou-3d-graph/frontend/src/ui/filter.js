@@ -1,23 +1,29 @@
-export function initRaceFilter(raceCategoryList, onRaceChange) {
+export function initRaceFilter(raceCategoryList, raceColors, onRaceChange) {
   const container = document.getElementById('race-filter-list');
-  let activeRace = null;
+  let activeRace  = null;
 
-  // Extract race name from category string like "蛮族人物" -> "蛮族"
-  // Filter out non-race categories like "事件", "人物"
   const EXCLUDE = new Set(['事件', '人物', '']);
   const races = raceCategoryList
     .filter(cat => cat.endsWith('人物') && cat !== '人物')
-    .map(cat => ({
-      category: cat,
-      race: cat.replace('人物', '').trim(),
-    }))
+    .map(cat => ({ race: cat.replace('人物', '').trim() }))
     .filter(r => r.race.length > 0 && !EXCLUDE.has(r.race));
 
-  races.forEach(({ category, race }) => {
+  races.forEach(({ race }) => {
     const btn = document.createElement('button');
-    btn.className = 'race-btn';
+    btn.className    = 'race-btn';
     btn.dataset.race = race;
-    btn.innerHTML = `<span>${category}</span>`;
+
+    const dot = document.createElement('span');
+    dot.className = 'race-dot';
+    const col = raceColors?.[race];
+    if (col) dot.style.background = `#${col.getHexString()}`;
+
+    const label = document.createElement('span');
+    label.textContent = race;
+
+    btn.appendChild(dot);
+    btn.appendChild(label);
+
     btn.addEventListener('click', () => {
       if (activeRace === race) {
         activeRace = null;

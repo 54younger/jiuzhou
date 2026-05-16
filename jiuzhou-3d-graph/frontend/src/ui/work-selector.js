@@ -1,16 +1,20 @@
 export function initWorkSelector(works, onWorkChange) {
-  const select = document.getElementById('work-selector');
-  works.forEach(w => {
-    const opt = document.createElement('option');
-    opt.value = w;
-    opt.textContent = w;
-    select.appendChild(opt);
-  });
-  const allOpt = document.createElement('option');
-  allOpt.value = '';
-  allOpt.textContent = '全部作品';
-  select.appendChild(allOpt);
+  const container  = document.getElementById('work-selector');
+  const defaultWork = works.includes('缥缈录') ? '缥缈录' : (works[0] ?? '');
+  let activeWork    = defaultWork;
 
-  select.addEventListener('change', () => onWorkChange(select.value));
-  onWorkChange(select.value);
+  [...works, ''].forEach(w => {
+    const btn = document.createElement('button');
+    btn.className   = 'work-pill' + (w === activeWork ? ' active' : '');
+    btn.textContent = w || '全部';
+    btn.dataset.work = w;
+    btn.addEventListener('click', () => {
+      if (activeWork === w) return;
+      activeWork = w;
+      container.querySelectorAll('.work-pill').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      onWorkChange(w);
+    });
+    container.appendChild(btn);
+  });
 }

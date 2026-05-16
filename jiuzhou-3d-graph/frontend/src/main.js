@@ -1,51 +1,60 @@
 import * as THREE from 'three';
 import { createScene } from './scene.js';
-import { buildNodeMeshes, RACE_COLORS } from './nodes.js';
-import { buildEdgeMeshes, updateEdgeVisibility } from './edges.js';
+import { buildNodeMeshes, RACE_COLORS, PERSON_COLOR, EVENT_COLOR, RING_BRIGHTNESS, EVENT_BRIGHTNESS_MULT } from './nodes.js';
+import { buildEdgeMeshes } from './edges.js';
+import { buildEdgeParticles } from './gfx/edge-particles.js';
+import { createDispersion } from './gfx/dispersion.js';
+import { createGestureRecognizer } from './gestures/recognizer.js';
 import { createInteractions, flyToNode } from './interactions.js';
 import { initSearch } from './ui/search.js';
 import { initRaceFilter } from './ui/filter.js';
-import { initWorkSelector } from './ui/work-selector.js';
+import { initDensityControl } from './ui/density.js';
 import { showDetailPanel, hideDetailPanel } from './ui/detail-panel.js';
 import { computeRaceHighlightSet } from './highlight.js';
 import { fetchGraph, fetchPath } from './api.js';
 
 async function main() {
   const canvas = document.getElementById('graph-canvas');
-  const { scene, camera, controls, renderer, composer } = createScene(canvas);
+  const { scene, camera, controls, renderer, composer, starGroups } = createScene(canvas);
 
-  // Fetch data
-  document.getElementById('loading-text').textContent = '获取图谱数据…';
+  document.getElementById('loading-text').textContent = '获取星图数据…';
   const graphData = await fetchGraph();
   const { nodes, edges, metadata } = graphData;
 
-  // Build scene objects
-  document.getElementById('loading-text').textContent = '构建 3D 场景…';
+  document.getElementById('loading-text').textContent = '构建九州星图…';
 
-  const { personMesh, eventMesh, nodeIdToInstance, nodeDataMap, persons, events } =
-    buildNodeMeshes(nodes, scene);
+  const {
+    proxyPersonMesh, proxyEventMesh,
+    particlePoints, particleMat,
+    nodeIdToInstance, nodeDataMap,
+    persons, events,
+    setNodeColor, flushColors, updateNodeScale,
+    setRegatherWaypoints,
+  } = buildNodeMeshes(nodes, scene);
 
-  const { meshes: edgeMeshes } = buildEdgeMeshes(nodes, edges, scene);
+  setRegatherWaypoints(edges);
 
-  // Lighting
-  scene.add(new THREE.AmbientLight(0xffffff, 0.5));
-  const pointLight = new THREE.PointLight(0x4fc3f7, 2, 300);
-  pointLight.position.set(0, 0, 0);
-  scene.add(pointLight);
+  const { updateEdgeWidth, onResize: onEdgeResize, updateEdgeColors } =
+    buildEdgeMeshes(nodes, edges, scene);
 
-  // --- App state ---
-  const defaultWork = metadata.works.includes('缥缈录') ? '缥缈录' : (metadata.works[0] ?? '');
+  const edgeParticles = buildEdgeParticles(nodes, edges, scene);
+  const dispersion    = createDispersion(particleMat, edgeParticles);
+
+  const DIM_NODE_COLOR = new THREE.Color(0x4a5266);
+  const PATH_COLOR     = new THREE.Color(0x5ab4e8);
+  const _nodeColor     = new THREE.Color();
+
   const state = {
-    focusWork: defaultWork,
-    activeRace: null,
-    raceMode: 'story',
-    hoveredId: null,
-    selectedId: null,
-    pathNodeIds: null,
-    neighbors: new Set(),
-    showWeak: true,
-    showSkeleton: true,
-    showEmotion: true,
+    activeRace:        null,
+    raceMode:          'story',
+    hoveredId:         null,
+    selectedId:        null,
+    pathNodeIds:       null,
+    hoveredNeighbors:  new Set(),
+    selectedNeighbors: new Set(),
+    showWeak:          true,
+    showSkeleton:      true,
+    showEmotion:       true,
   };
 
   function getNeighbors(nodeId) {
@@ -57,81 +66,62 @@ async function main() {
     return nbSet;
   }
 
-  const RING_BRIGHTNESS = { core: 1.0, middle: 0.7, outer: 0.45, ambient: 0.15 };
-
   function refreshVisuals() {
     const raceHighlightSet = state.activeRace
       ? computeRaceHighlightSet(nodeDataMap, edges, state.activeRace, state.raceMode)
       : null;
 
+    let focusNodeSet = null;
+    if (state.pathNodeIds) {
+      focusNodeSet = state.pathNodeIds;
+    } else if (raceHighlightSet) {
+      focusNodeSet = raceHighlightSet;
+    } else if (state.selectedId !== null) {
+      focusNodeSet = new Set([state.selectedId, ...state.selectedNeighbors]);
+    } else if (state.hoveredId !== null) {
+      focusNodeSet = new Set([state.hoveredId, ...state.hoveredNeighbors]);
+    }
+
     nodeDataMap.forEach((n, nid) => {
       const inst = nodeIdToInstance.get(nid);
       if (!inst) return;
 
-      let alpha = 1.0;
-      let useRaceColor = false;
-
-      // Work focus
-      if (state.focusWork) {
-        const inWork = n.works && n.works.includes(state.focusWork);
-        if (!inWork) alpha = 0.1;
-      }
-
-      // Race highlight
-      if (raceHighlightSet) {
-        if (raceHighlightSet.has(nid)) {
-          alpha = Math.max(alpha, 0.9);
-          useRaceColor = true;
-        } else {
-          alpha *= 0.1;
-        }
-      }
-
-      // Hover dimming
-      if (state.hoveredId && nid !== state.hoveredId && !state.neighbors.has(nid)) {
-        alpha *= 0.15;
-      }
-      if (state.selectedId && nid !== state.selectedId && !state.neighbors.has(nid)) {
-        alpha *= 0.2;
-      }
-
-      // Path highlighting
       if (state.pathNodeIds) {
-        alpha = state.pathNodeIds.has(nid) ? 1.0 : 0.04;
-        useRaceColor = false;
-      }
-
-      const ringBright = RING_BRIGHTNESS[n.ring] || 0.15;
-      let baseColor;
-      if (useRaceColor && state.activeRace) {
-        baseColor = RACE_COLORS[state.activeRace] || new THREE.Color(0xfff5e8);
-      } else if (state.pathNodeIds?.has(nid)) {
-        baseColor = new THREE.Color(0x2997ff);
+        _nodeColor.copy(state.pathNodeIds.has(nid) ? PATH_COLOR : DIM_NODE_COLOR);
+      } else if (raceHighlightSet) {
+        if (raceHighlightSet.has(nid)) {
+          _nodeColor.copy(RACE_COLORS[state.activeRace] || PERSON_COLOR).multiplyScalar(0.82);
+        } else {
+          _nodeColor.copy(DIM_NODE_COLOR);
+        }
+      } else if (focusNodeSet) {
+        if (focusNodeSet.has(nid)) {
+          _nodeColor.copy(inst.type === 'event' ? EVENT_COLOR : PERSON_COLOR).multiplyScalar(0.82);
+          if (inst.type === 'event') _nodeColor.multiplyScalar(EVENT_BRIGHTNESS_MULT);
+        } else {
+          _nodeColor.copy(DIM_NODE_COLOR);
+        }
       } else {
-        baseColor = new THREE.Color(0xfff5e8);
+        const brightness = RING_BRIGHTNESS[n.ring] || RING_BRIGHTNESS.ambient;
+        _nodeColor.copy(inst.type === 'event' ? EVENT_COLOR : PERSON_COLOR).multiplyScalar(brightness);
+        if (inst.type === 'event') _nodeColor.multiplyScalar(EVENT_BRIGHTNESS_MULT);
       }
 
-      const finalBright = ringBright * Math.max(alpha, 0.01);
-      const fc = baseColor.clone().multiplyScalar(finalBright);
-
-      inst.mesh.instanceColor.array[inst.index * 3] = fc.r;
-      inst.mesh.instanceColor.array[inst.index * 3 + 1] = fc.g;
-      inst.mesh.instanceColor.array[inst.index * 3 + 2] = fc.b;
+      setNodeColor(nid, _nodeColor.r, _nodeColor.g, _nodeColor.b);
     });
 
-    personMesh.instanceColor.needsUpdate = true;
-    eventMesh.instanceColor.needsUpdate = true;
+    flushColors();
 
-    updateEdgeVisibility(edgeMeshes, {
-      showWeak: state.showWeak,
+    updateEdgeColors(focusNodeSet, {
       showSkeleton: state.showSkeleton,
-      showEmotion: state.showEmotion,
+      showEmotion:  state.showEmotion,
+      showWeak:     state.showWeak,
     });
   }
 
-  // --- Interactions ---
+  // Proxy meshes for raycasting (invisible, same interface as old InstancedMesh)
   const interactions = createInteractions(
-    camera, renderer, personMesh, eventMesh, nodeIdToInstance, nodeDataMap, persons, events
+    camera, renderer, proxyPersonMesh, proxyEventMesh, nodeIdToInstance, nodeDataMap, persons, events
   );
 
   const tooltip = document.getElementById('tooltip');
@@ -139,15 +129,15 @@ async function main() {
   interactions.on('onHover', (id, mx, my) => {
     state.hoveredId = id;
     if (id) {
-      state.neighbors = getNeighbors(id);
+      state.hoveredNeighbors = getNeighbors(id);
       const n = nodeDataMap.get(id);
       tooltip.textContent = n?.label || id;
       tooltip.style.left = mx + 'px';
-      tooltip.style.top = my + 'px';
+      tooltip.style.top  = my + 'px';
       tooltip.classList.remove('hidden');
       document.body.style.cursor = 'pointer';
     } else {
-      state.neighbors = new Set();
+      state.hoveredNeighbors = new Set();
       tooltip.classList.add('hidden');
       document.body.style.cursor = '';
     }
@@ -156,14 +146,14 @@ async function main() {
 
   interactions.on('onMousePos', (mx, my) => {
     tooltip.style.left = mx + 'px';
-    tooltip.style.top = my + 'px';
+    tooltip.style.top  = my + 'px';
   });
 
   function openNode(id) {
     const n = nodeDataMap.get(id);
     if (!n) return;
-    state.selectedId = id;
-    state.neighbors = getNeighbors(id);
+    state.selectedId        = id;
+    state.selectedNeighbors = getNeighbors(id);
     flyToNode(camera, controls, n);
     showDetailPanel(n, edges, nodeDataMap, (targetId) => {
       openNode(targetId);
@@ -173,13 +163,10 @@ async function main() {
   }
 
   interactions.on('onClick', (id) => {
-    if (pathQueryState.active) {
-      handlePathClick(id);
-      return;
-    }
+    if (pathQueryState.active) { handlePathClick(id); return; }
     if (!id) {
-      state.selectedId = null;
-      state.neighbors = new Set();
+      state.selectedId        = null;
+      state.selectedNeighbors = new Set();
       hideDetailPanel();
       refreshVisuals();
       return;
@@ -188,55 +175,46 @@ async function main() {
   });
 
   document.getElementById('detail-close').addEventListener('click', () => {
-    state.selectedId = null;
-    state.neighbors = new Set();
+    state.selectedId        = null;
+    state.selectedNeighbors = new Set();
     hideDetailPanel();
     refreshVisuals();
   });
 
-  // --- UI: Work selector ---
-  initWorkSelector(metadata.works, (work) => {
-    state.focusWork = work;
-    refreshVisuals();
-  });
-
-  // --- UI: Race filter ---
-  initRaceFilter(metadata.race_categories, (race) => {
+  initRaceFilter(metadata.race_categories, RACE_COLORS, (race) => {
     state.activeRace = race;
     refreshVisuals();
   });
 
-  // --- UI: Edge toggles ---
+  initDensityControl(({ nodeScale, edgeScale }) => {
+    updateNodeScale(nodeScale);
+    updateEdgeWidth(edgeScale);
+    edgeParticles.setPointSizeScale(edgeScale);
+  });
+
   document.getElementById('toggle-weak-edges').addEventListener('change', e => {
-    state.showWeak = e.target.checked;
-    refreshVisuals();
+    state.showWeak = e.target.checked; refreshVisuals();
   });
   document.getElementById('toggle-skeleton-edges').addEventListener('change', e => {
-    state.showSkeleton = e.target.checked;
-    refreshVisuals();
+    state.showSkeleton = e.target.checked; refreshVisuals();
   });
   document.getElementById('toggle-emotion-edges').addEventListener('change', e => {
-    state.showEmotion = e.target.checked;
-    refreshVisuals();
+    state.showEmotion = e.target.checked; refreshVisuals();
   });
 
   document.querySelectorAll('input[name="race-mode"]').forEach(radio => {
-    radio.addEventListener('change', () => {
-      state.raceMode = radio.value;
-      refreshVisuals();
-    });
+    radio.addEventListener('change', () => { state.raceMode = radio.value; refreshVisuals(); });
   });
 
-  // --- UI: Search ---
-  initSearch((nodeId) => {
-    openNode(nodeId);
-  });
+  initSearch((nodeId) => { openNode(nodeId); });
+
+  window.addEventListener('resize', () => { onEdgeResize(window.innerWidth, window.innerHeight); });
 
   // --- Path query ---
   const pathQueryState = { active: false, sourceId: null };
 
   document.getElementById('path-query-btn').addEventListener('click', () => {
-    pathQueryState.active = true;
+    pathQueryState.active   = true;
     pathQueryState.sourceId = null;
     document.getElementById('path-overlay').classList.remove('hidden');
     document.getElementById('path-status').textContent = '点击选择起点';
@@ -246,7 +224,7 @@ async function main() {
   });
 
   document.getElementById('path-cancel').addEventListener('click', () => {
-    pathQueryState.active = false;
+    pathQueryState.active   = false;
     pathQueryState.sourceId = null;
     document.getElementById('path-overlay').classList.add('hidden');
     state.pathNodeIds = null;
@@ -272,21 +250,67 @@ async function main() {
     }
   }
 
-  // --- Initial visual state ---
+  // --- Gesture interaction ---
+  const gestureRecognizer = createGestureRecognizer();
+
+  gestureRecognizer.on('rotate', dx => {
+    const target = controls.target;
+    const offset = camera.position.clone().sub(target);
+    offset.applyAxisAngle(new THREE.Vector3(0, 1, 0), -dx * 0.4);
+    camera.position.copy(target).add(offset);
+    camera.lookAt(target);
+    controls.update();
+  });
+
+  gestureRecognizer.on('zoom', dz => {
+    const target = controls.target;
+    const offset = camera.position.clone().sub(target);
+    offset.multiplyScalar(1 + dz * 0.04);
+    camera.position.copy(target).add(offset);
+    controls.update();
+  });
+
+  gestureRecognizer.on('clap', () => { dispersion.toggle(); });
+
+  const gestureToggle = document.getElementById('gesture-toggle');
+  if (gestureToggle) {
+    gestureToggle.addEventListener('change', async () => {
+      if (gestureToggle.checked) {
+        await gestureRecognizer.enable();
+      } else {
+        gestureRecognizer.disable();
+        const el = document.getElementById('gesture-status');
+        if (el) el.textContent = '手势未启用';
+      }
+    });
+  }
+
   refreshVisuals();
 
   // --- Render loop ---
+  let lastFrameTime = performance.now() * 0.001;
+
   function animate() {
     requestAnimationFrame(animate);
+    const now = performance.now() * 0.001;
+    const dt  = Math.min(now - lastFrameTime, 0.1); // cap dt to avoid big jumps
+    lastFrameTime = now;
+
     controls.update();
+    particleMat.uniforms.uTime.value = now;
+    edgeParticles.update(now, dt);
+    dispersion.update(now);
+
+    const nearStars = starGroups[2];
+    nearStars.mat.opacity = nearStars.baseOpacity + 0.08 * Math.sin(now * 1.2);
+
     composer.render();
   }
   animate();
 
-  // --- Hide loading overlay ---
   const loading = document.getElementById('loading');
   loading.classList.add('done');
-  setTimeout(() => { loading.style.display = 'none'; }, 600);
+  setTimeout(() => { loading.style.display = 'none'; }, 700);
 }
 
 main().catch(console.error);

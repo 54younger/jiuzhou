@@ -81,7 +81,7 @@
     "entity_type": "Person",
     "properties": {
       "categories": [
-        "人物"
+        "华族人物"
       ],
       "position": "晁初钦天监博士",
       "summary": "晁初钦天监博士，高帝谋士"
@@ -140,7 +140,7 @@
     "entity_type": "Person",
     "properties": {
       "categories": [
-        "人物"
+        "蛮族人物"
       ],
       "faction": "白衣道",
       "era": "未明确指出",
@@ -637,7 +637,7 @@
     "entity_type": "Person",
     "properties": {
       "categories": [
-        "人物"
+        "华族人物"
       ],
       "era": "高帝国时期",
       "position": "龙渊阁首座",
@@ -750,7 +750,7 @@
     "entity_type": "Person",
     "properties": {
       "categories": [
-        "人物"
+        "华族人物"
       ],
       "era": "葵花时代",
       "title_honor": "寂的教长",
@@ -13319,7 +13319,7 @@
     "entity_type": "Person",
     "properties": {
       "categories": [
-        "人物"
+        "华族人物"
       ],
       "era": "风炎时代",
       "title_honor": "辰月之龙",
@@ -13734,7 +13734,7 @@
     "entity_type": "Person",
     "properties": {
       "categories": [
-        "人物"
+        "羽族人物"
       ]
     },
     "sources": [

@@ -4,6 +4,12 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>九州世界知识图谱</title>
+
+<!-- Noto Serif SC — 宋体 for display and headings -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;700&display=swap" rel="stylesheet">
+
 <link rel="stylesheet" href="styles.css"/>
 <script type="importmap">
 {
@@ -14,6 +20,9 @@
 }
 </script>
 <script src="config.js"></script>
+<!-- MediaPipe Hands CDN (exposes window.Hands, window.Camera) -->
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4/hands.js" crossorigin="anonymous"></script>
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3/camera_utils.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -24,25 +33,41 @@
     <input id="search-input" type="text" placeholder="搜索人物或事件…" autocomplete="off"/>
     <ul id="search-results" hidden></ul>
   </div>
-  <select id="work-selector"></select>
 </header>
 
-<!-- Left sidebar: race filter -->
+<!-- Left sidebar -->
 <aside id="sidebar-left">
-  <div class="sidebar-title">种族筛选</div>
+  <div class="sidebar-title">种族</div>
   <div id="race-filter-list"></div>
+
   <div class="sidebar-divider"></div>
   <div class="sidebar-title">边显示</div>
-  <label class="toggle-row"><input type="checkbox" id="toggle-weak-edges" checked/> 弱关系边</label>
+  <label class="toggle-row"><input type="checkbox" id="toggle-weak-edges" checked/> 弱关系</label>
   <label class="toggle-row"><input type="checkbox" id="toggle-skeleton-edges" checked/> 血缘/师承</label>
   <label class="toggle-row"><input type="checkbox" id="toggle-emotion-edges" checked/> 情感/敌对</label>
+
   <div class="sidebar-divider"></div>
   <div class="sidebar-title">种族模式</div>
   <label class="toggle-row"><input type="radio" name="race-mode" value="story" checked/> 剧情联动</label>
   <label class="toggle-row"><input type="radio" name="race-mode" value="person"/> 仅人物</label>
+
+  <div class="sidebar-divider"></div>
+  <div class="sidebar-title">视觉密度</div>
+  <div id="density-control" class="density-seg"></div>
+
+  <div class="sidebar-divider"></div>
+  <div class="sidebar-title">手势交互</div>
+  <label class="toggle-row">
+    <input type="checkbox" id="gesture-toggle"/> 启用手势
+  </label>
+  <div id="gesture-status" class="gesture-status-text">手势未启用</div>
+
   <div class="sidebar-divider"></div>
   <button id="path-query-btn">路径查询</button>
 </aside>
+
+<!-- Hidden video for MediaPipe camera feed -->
+<video id="hand-cam" autoplay playsinline style="display:none"></video>
 
 <!-- Right: detail panel -->
 <aside id="detail-panel" class="hidden">
@@ -53,11 +78,15 @@
 <!-- 3D canvas -->
 <canvas id="graph-canvas"></canvas>
 
+<!-- Atmospheric overlays (above canvas, below UI) -->
+<div id="bg-overlay"></div>
+<div id="vignette"></div>
+
 <!-- Loading overlay -->
 <div id="loading">
   <div id="loading-inner">
     <div class="loading-ring"></div>
-    <div id="loading-text">加载九州世界…</div>
+    <div id="loading-text">绘制九州星图…</div>
   </div>
 </div>
 

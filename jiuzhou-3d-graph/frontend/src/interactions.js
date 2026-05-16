@@ -1,4 +1,5 @@
 import * as THREE from 'three';
+import { SPREAD as FLY_SPREAD, FLY_STOP_DIST as _FLY_STOP, FLY_DURATION as _FLY_DUR } from './constants.js';
 
 export function createInteractions(camera, renderer, personMesh, eventMesh, nodeIdToInstance, nodeDataMap, persons, events) {
   const raycaster = new THREE.Raycaster();
@@ -46,26 +47,36 @@ export function createInteractions(camera, renderer, personMesh, eventMesh, node
   };
 }
 
-export function flyToNode(camera, controls, nodeData, duration = 1200) {
-  const target = new THREE.Vector3(nodeData.x, nodeData.y, nodeData.z);
-  const startPos = camera.position.clone();
-  const startTarget = controls.target.clone();
+const FLY_STOP_DIST = _FLY_STOP;
 
-  const dir = target.clone().normalize();
-  const endPos = target.clone().addScaledVector(dir, 25);
+export function flyToNode(camera, controls, nodeData, duration = _FLY_DUR) {
+  const target      = new THREE.Vector3(
+    nodeData.x * FLY_SPREAD, nodeData.y * FLY_SPREAD, nodeData.z * FLY_SPREAD
+  );
+  const startPos    = camera.position.clone();
+  const startTarget = controls.target.clone();
+  const dir         = camera.position.clone().sub(target).normalize();
+  const endPos      = target.clone().addScaledVector(dir, FLY_STOP_DIST);
+
+  // 关键：动画期间禁用 OrbitControls，否则 damping + minDistance 会覆盖 lerp 结果
+  const wasEnabled = controls.enabled;
+  controls.enabled = false;
 
   const start = performance.now();
-
   function animate() {
     const elapsed = performance.now() - start;
-    const t = Math.min(elapsed / duration, 1);
-    const ease = 1 - Math.pow(1 - t, 3);
+    const t       = Math.min(elapsed / duration, 1);
+    const ease    = 1 - Math.pow(1 - t, 3);
 
     camera.position.lerpVectors(startPos, endPos, ease);
     controls.target.lerpVectors(startTarget, target, ease);
-    controls.update();
 
-    if (t < 1) requestAnimationFrame(animate);
+    if (t < 1) {
+      requestAnimationFrame(animate);
+    } else {
+      controls.enabled = wasEnabled;
+      controls.update();   // 动画结束后同步 OrbitControls 内部 spherical state
+    }
   }
   animate();
 }
