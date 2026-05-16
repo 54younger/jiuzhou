@@ -9,6 +9,11 @@ def _esc(s: str) -> str:
     return s.replace("\\", "\\\\").replace("'", "\\'")
 
 
+def _str_list(items: list[str]) -> str:
+    """将字符串列表序列化为 Cypher 数组字面量，如 ['a', 'b']。"""
+    return "[" + ", ".join(f"'{_esc(v)}'" for v in items) + "]"
+
+
 class Neo4jCypherExporter(GraphStore):
     def __init__(self, output_path: str | Path = "output/kg_neo4j.cypher") -> None:
         self.output_path = Path(output_path)
@@ -24,20 +29,41 @@ class Neo4jCypherExporter(GraphStore):
             "// 节点",
         ]
         for e in kg.entities.values():
-            label   = _esc(e.label)
-            etype   = e.entity_type
-            summary = _esc(e.properties.get("summary", ""))
+            props = e.properties
+            sets: list[str] = [
+                f"n.label='{_esc(e.label)}'",
+                f"n.summary='{_esc(props.get('summary', ''))}'",
+            ]
+
+            categories = props.get("categories", [])
+            if categories:
+                sets.append(f"n.categories={_str_list(categories)}")
+
+            if e.sources:
+                sets.append(f"n.sources={_str_list(e.sources)}")
+
+            for key in ("era", "title_honor", "position"):
+                val = props.get(key)
+                if val:
+                    sets.append(f"n.{key}='{_esc(val)}'")
+
             lines.append(
-                f"MERGE (n:Entity:{etype} {{id: '{_esc(e.id)}'}}) "
-                f"SET n.label='{label}', n.summary='{summary}';"
+                f"MERGE (n:Entity:{e.entity_type} {{id: '{_esc(e.id)}'}}) "
+                f"SET {', '.join(sets)};"
             )
 
         lines.append("\n// 关系")
         for r in kg.relations:
-            rel_type = r.relation.upper().replace(" ", "_").replace("_", "_")
+            rel_type = r.relation.upper().replace(" ", "_")
+            rel_props: list[str] = [
+                f"relation: '{_esc(r.relation)}'",
+                f"confidence: {r.confidence}",
+            ]
+            if r.evidence:
+                rel_props.append(f"evidence: '{_esc(r.evidence)}'")
             lines.append(
                 f"MATCH (a:Entity {{id:'{_esc(r.source)}'}}), (b:Entity {{id:'{_esc(r.target)}'}}) "
-                f"MERGE (a)-[:{rel_type} {{confidence:{r.confidence}}}]->(b);"
+                f"MERGE (a)-[:{rel_type} {{{', '.join(rel_props)}}}]->(b);"
             )
 
         self.output_path.write_text("\n".join(lines), encoding="utf-8")
