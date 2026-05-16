@@ -280,13 +280,6 @@ html, body {
 }
 #path-cancel:hover { border-color: var(--text); color: var(--text); }
 
-/* Gesture status text in sidebar */
-.gesture-status-text {
-  font-size: 11px; color: var(--text-muted);
-  padding: 3px 4px; font-family: var(--font-body);
-  line-height: 1.4;
-}
-
 /* Scrollbar */
 ::-webkit-scrollbar { width: 3px; }
 ::-webkit-scrollbar-track { background: transparent; }

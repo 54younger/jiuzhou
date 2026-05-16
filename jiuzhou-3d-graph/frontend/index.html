@@ -20,9 +20,6 @@
 }
 </script>
 <script src="config.js"></script>
-<!-- MediaPipe Hands CDN (exposes window.Hands, window.Camera) -->
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4/hands.js" crossorigin="anonymous"></script>
-<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils@0.3/camera_utils.js" crossorigin="anonymous"></script>
 </head>
 <body>
 
@@ -56,18 +53,8 @@
   <div id="density-control" class="density-seg"></div>
 
   <div class="sidebar-divider"></div>
-  <div class="sidebar-title">手势交互</div>
-  <label class="toggle-row">
-    <input type="checkbox" id="gesture-toggle"/> 启用手势
-  </label>
-  <div id="gesture-status" class="gesture-status-text">手势未启用</div>
-
-  <div class="sidebar-divider"></div>
   <button id="path-query-btn">路径查询</button>
 </aside>
-
-<!-- Hidden video for MediaPipe camera feed -->
-<video id="hand-cam" autoplay playsinline style="display:none"></video>
 
 <!-- Right: detail panel -->
 <aside id="detail-panel" class="hidden">

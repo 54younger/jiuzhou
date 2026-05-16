@@ -6,6 +6,7 @@ export const SPREAD = 3.5;          // 节点坐标倍率，越大节点间距�
 
 // ── 节点几何 ──────────────────────────────────────────────────────────────
 export const NODE_RADIUS_COEFF     = 1;     // 节点半径 = 1 + sqrt(degree) * COEFF
+export const PERSON_RADIUS_MULT    = 1.3;   // 人物节点半径倍率（仅 Person 生效）
 export const NODE_PARTICLE_DENSITY = 600;  // 粒子数 ∝ DENSITY × r²，越大越亮/越慢
 export const NODE_PROXY_SCALE      = 1.5;  // raycast 代理球半径 = nodeRadius × SCALE
 export const NODE_POINT_SIZE_BASE  = 500;  // 节点粒子渲染大小基数

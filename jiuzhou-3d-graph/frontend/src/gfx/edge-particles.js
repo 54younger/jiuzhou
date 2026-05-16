@@ -6,8 +6,9 @@ import {
 } from '../constants.js';
 
 const PARTICLES_PER_UNIT = 60;
-const MIN_PER_EDGE       = 80;
+const MIN_PER_EDGE       = 800;
 const MAX_PER_EDGE       = 1500;
+const DIMMED_FOCUS_ALPHA = 0.12;
 
 const STRONG_CATS  = new Set(['skeleton', 'emotion']);
 const ALLY_RELS    = new Set(['盟友', '效忠', '朋友/知己', '战友', '同僚', '同僚/同事']);
@@ -44,11 +45,21 @@ export function buildEdgeParticles(nodes, edges, scene) {
     const { p0, ctrl, p2: end } = bezierCP(p1.clone(), p2.clone());
     const approxLen = p1.distanceTo(p2);
     const count = Math.max(MIN_PER_EDGE, Math.min(MAX_PER_EDGE, Math.round(approxLen * PARTICLES_PER_UNIT)));
-    strongEdges.push({ p0, ctrl, end, col: edgeColor(e.category, e.relation), count });
+    strongEdges.push({
+      p0,
+      ctrl,
+      end,
+      col: edgeColor(e.category, e.relation),
+      count,
+      source: e.source,
+      target: e.target,
+    });
   });
 
   const numEdges = strongEdges.length;
-  if (numEdges === 0) return { update() {}, setFlowPaused() {}, setPointSizeScale() {} };
+  if (numEdges === 0) {
+    return { update() {}, setFlowPaused() {}, setPointSizeScale() {}, setVisibility() {}, updateFocus() {} };
+  }
 
   // Edge DataTexture: 4 texels per edge (p0, ctrl, p2, color), total width = 1024
   const edgeData = new Float32Array(1024 * 4);
@@ -61,7 +72,7 @@ export function buildEdgeParticles(nodes, edges, scene) {
     edgeData[(b + 2) * 4]     = e.end.x;   edgeData[(b + 2) * 4 + 1] = e.end.y;
     edgeData[(b + 2) * 4 + 2] = e.end.z;   edgeData[(b + 2) * 4 + 3] = 0;
     edgeData[(b + 3) * 4]     = e.col.r;   edgeData[(b + 3) * 4 + 1] = e.col.g;
-    edgeData[(b + 3) * 4 + 2] = e.col.b;   edgeData[(b + 3) * 4 + 3] = 0;
+    edgeData[(b + 3) * 4 + 2] = e.col.b;   edgeData[(b + 3) * 4 + 3] = 1;
   });
 
   const edgeTex = new THREE.DataTexture(edgeData, 1024, 1, THREE.RGBAFormat, THREE.FloatType);
@@ -94,6 +105,9 @@ export function buildEdgeParticles(nodes, edges, scene) {
   geo.setAttribute('aBrownSeed',new THREE.BufferAttribute(aBrownSeed,1));
 
   const mat    = createEdgeFlowMaterial(edgeTex);
+  if (!mat.uniforms.uEdgeVisibility) {
+    mat.uniforms.uEdgeVisibility = { value: 1.0 };
+  }
   const points = new THREE.Points(geo, mat);
   points.frustumCulled = false;
   scene.add(points);
@@ -110,5 +124,24 @@ export function buildEdgeParticles(nodes, edges, scene) {
     mat.uniforms.uPointSizeScale.value = s;
   }
 
-  return { update, setFlowPaused, setPointSizeScale };
+  function setVisibility(v) {
+    if (!mat.uniforms.uEdgeVisibility) {
+      mat.uniforms.uEdgeVisibility = { value: 1.0 };
+    }
+    mat.uniforms.uEdgeVisibility.value = Math.max(0, Math.min(1, v));
+  }
+
+  function updateFocus(focusNodeSet, dimmedAlpha = DIMMED_FOCUS_ALPHA, focusBlend = 1) {
+    const dimmed = Math.max(0, Math.min(1, dimmedAlpha));
+    const blend = Math.max(0, Math.min(1, focusBlend));
+    const blendedDimmed = 1 + (dimmed - 1) * blend;
+    strongEdges.forEach((e, i) => {
+      const focused = focusNodeSet === null
+        || (focusNodeSet.has(e.source) && focusNodeSet.has(e.target));
+      edgeData[(i * 4 + 3) * 4 + 3] = focused ? 1 : blendedDimmed;
+    });
+    edgeTex.needsUpdate = true;
+  }
+
+  return { update, setFlowPaused, setPointSizeScale, setVisibility, updateFocus };
 }

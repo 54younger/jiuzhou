@@ -4,7 +4,6 @@ import { buildNodeMeshes, RACE_COLORS, PERSON_COLOR, EVENT_COLOR, RING_BRIGHTNES
 import { buildEdgeMeshes } from './edges.js';
 import { buildEdgeParticles } from './gfx/edge-particles.js';
 import { createDispersion } from './gfx/dispersion.js';
-import { createGestureRecognizer } from './gestures/recognizer.js';
 import { createInteractions, flyToNode } from './interactions.js';
 import { initSearch } from './ui/search.js';
 import { initRaceFilter } from './ui/filter.js';
@@ -14,6 +13,10 @@ import { computeRaceHighlightSet } from './highlight.js';
 import { fetchGraph, fetchPath } from './api.js';
 
 async function main() {
+  const HOVER_FOCUS_DELAY_MS = 1000;
+  const HOVER_FOCUS_FADE_SEC = 0.35;
+  const HOVER_DIMMED_EDGE_ALPHA = 0.2;
+
   const canvas = document.getElementById('graph-canvas');
   const { scene, camera, controls, renderer, composer, starGroups } = createScene(canvas);
 
@@ -57,6 +60,11 @@ async function main() {
     showEmotion:       true,
   };
 
+  let hoverFocusTimer = null;
+  let hoverCandidateId = null;
+  let hoverFocusBlend = 0;
+  let hoverFocusBlendTarget = 0;
+
   function getNeighbors(nodeId) {
     const nbSet = new Set();
     edges.forEach(e => {
@@ -90,7 +98,12 @@ async function main() {
         _nodeColor.copy(state.pathNodeIds.has(nid) ? PATH_COLOR : DIM_NODE_COLOR);
       } else if (raceHighlightSet) {
         if (raceHighlightSet.has(nid)) {
-          _nodeColor.copy(RACE_COLORS[state.activeRace] || PERSON_COLOR).multiplyScalar(0.82);
+          // Only color persons with race color; events remain event-colored
+          if (inst.type === 'event') {
+            _nodeColor.copy(EVENT_COLOR).multiplyScalar(EVENT_BRIGHTNESS_MULT);
+          } else {
+            _nodeColor.copy(RACE_COLORS[state.activeRace] || PERSON_COLOR).multiplyScalar(0.82);
+          }
         } else {
           _nodeColor.copy(DIM_NODE_COLOR);
         }
@@ -112,10 +125,35 @@ async function main() {
 
     flushColors();
 
+    const isHoverFocusMode = !state.pathNodeIds
+      && !raceHighlightSet
+      && state.selectedId === null
+      && state.hoveredId !== null;
+    const focusBlend = isHoverFocusMode ? hoverFocusBlend : 1;
+
+    if (focusNodeSet && isHoverFocusMode) {
+      nodeDataMap.forEach((n, nid) => {
+        if (focusNodeSet.has(nid)) return;
+        const inst = nodeIdToInstance.get(nid);
+        if (!inst) return;
+
+        const base = inst.type === 'event' ? EVENT_COLOR : PERSON_COLOR;
+        let brightness = RING_BRIGHTNESS[n.ring] || RING_BRIGHTNESS.ambient;
+        if (inst.type === 'event') brightness *= EVENT_BRIGHTNESS_MULT;
+        _nodeColor.copy(base).multiplyScalar(brightness).lerp(DIM_NODE_COLOR, focusBlend);
+        setNodeColor(nid, _nodeColor.r, _nodeColor.g, _nodeColor.b);
+      });
+      flushColors();
+    }
+
+    const dimmedAlpha = isHoverFocusMode ? HOVER_DIMMED_EDGE_ALPHA : undefined;
+    edgeParticles.updateFocus(focusNodeSet, dimmedAlpha, focusBlend);
+
     updateEdgeColors(focusNodeSet, {
       showSkeleton: state.showSkeleton,
       showEmotion:  state.showEmotion,
       showWeak:     state.showWeak,
+      focusBlend,
     });
   }
 
@@ -126,22 +164,52 @@ async function main() {
 
   const tooltip = document.getElementById('tooltip');
 
+  function clearHoverFocusTimer() {
+    if (hoverFocusTimer) {
+      clearTimeout(hoverFocusTimer);
+      hoverFocusTimer = null;
+    }
+  }
+
   interactions.on('onHover', (id, mx, my) => {
-    state.hoveredId = id;
     if (id) {
-      state.hoveredNeighbors = getNeighbors(id);
       const n = nodeDataMap.get(id);
       tooltip.textContent = n?.label || id;
       tooltip.style.left = mx + 'px';
       tooltip.style.top  = my + 'px';
       tooltip.classList.remove('hidden');
       document.body.style.cursor = 'pointer';
+
+      if (hoverCandidateId !== id) {
+        hoverCandidateId = id;
+        clearHoverFocusTimer();
+        if (state.hoveredId !== null) {
+          state.hoveredId = null;
+          state.hoveredNeighbors = new Set();
+          hoverFocusBlend = 0;
+          hoverFocusBlendTarget = 0;
+          refreshVisuals();
+        }
+        hoverFocusTimer = setTimeout(() => {
+          if (hoverCandidateId !== id) return;
+          state.hoveredId = id;
+          state.hoveredNeighbors = getNeighbors(id);
+          hoverFocusBlend = 0;
+          hoverFocusBlendTarget = 1;
+          refreshVisuals();
+        }, HOVER_FOCUS_DELAY_MS);
+      }
     } else {
+      hoverCandidateId = null;
+      clearHoverFocusTimer();
+      state.hoveredId = null;
       state.hoveredNeighbors = new Set();
+      hoverFocusBlend = 0;
+      hoverFocusBlendTarget = 0;
       tooltip.classList.add('hidden');
       document.body.style.cursor = '';
+      refreshVisuals();
     }
-    refreshVisuals();
   });
 
   interactions.on('onMousePos', (mx, my) => {
@@ -159,6 +227,18 @@ async function main() {
       openNode(targetId);
       refreshVisuals();
     });
+    // When opening a Person node, use its race_category (e.g. "华族人物")
+    // as the active race filter (trim trailing '人物').
+    if (n.type === 'Person') {
+      const rc = n.race_category || '';
+      const derived = rc.replace(/人物$/, '').trim();
+      state.activeRace = derived.length ? derived : (n.race || null);
+      // Update sidebar buttons to reflect selection
+      document.querySelectorAll('#race-filter-list .race-btn').forEach(btn => {
+        const r = btn.dataset.race;
+        if (r === state.activeRace) btn.classList.add('active'); else btn.classList.remove('active');
+      });
+    }
     refreshVisuals();
   }
 
@@ -250,42 +330,8 @@ async function main() {
     }
   }
 
-  // --- Gesture interaction ---
-  const gestureRecognizer = createGestureRecognizer();
-
-  gestureRecognizer.on('rotate', dx => {
-    const target = controls.target;
-    const offset = camera.position.clone().sub(target);
-    offset.applyAxisAngle(new THREE.Vector3(0, 1, 0), -dx * 0.4);
-    camera.position.copy(target).add(offset);
-    camera.lookAt(target);
-    controls.update();
-  });
-
-  gestureRecognizer.on('zoom', dz => {
-    const target = controls.target;
-    const offset = camera.position.clone().sub(target);
-    offset.multiplyScalar(1 + dz * 0.04);
-    camera.position.copy(target).add(offset);
-    controls.update();
-  });
-
-  gestureRecognizer.on('clap', () => { dispersion.toggle(); });
-
-  const gestureToggle = document.getElementById('gesture-toggle');
-  if (gestureToggle) {
-    gestureToggle.addEventListener('change', async () => {
-      if (gestureToggle.checked) {
-        await gestureRecognizer.enable();
-      } else {
-        gestureRecognizer.disable();
-        const el = document.getElementById('gesture-status');
-        if (el) el.textContent = '手势未启用';
-      }
-    });
-  }
-
   refreshVisuals();
+  dispersion.playIntroRegatherOnly();
 
   // --- Render loop ---
   let lastFrameTime = performance.now() * 0.001;
@@ -295,6 +341,15 @@ async function main() {
     const now = performance.now() * 0.001;
     const dt  = Math.min(now - lastFrameTime, 0.1); // cap dt to avoid big jumps
     lastFrameTime = now;
+
+    if (hoverFocusBlend !== hoverFocusBlendTarget) {
+      const step = Math.min(1, dt / HOVER_FOCUS_FADE_SEC);
+      hoverFocusBlend += (hoverFocusBlendTarget - hoverFocusBlend) * step;
+      if (Math.abs(hoverFocusBlendTarget - hoverFocusBlend) < 1e-3) {
+        hoverFocusBlend = hoverFocusBlendTarget;
+      }
+      refreshVisuals();
+    }
 
     controls.update();
     particleMat.uniforms.uTime.value = now;

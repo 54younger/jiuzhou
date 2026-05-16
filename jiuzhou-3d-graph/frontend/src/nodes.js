@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { TEX_W, createNodeParticleMaterial } from './gfx/dual-shader.js';
 import {
-  SPREAD, NODE_RADIUS_COEFF, NODE_PARTICLE_DENSITY, NODE_PROXY_SCALE,
+  SPREAD, NODE_RADIUS_COEFF, PERSON_RADIUS_MULT, NODE_PARTICLE_DENSITY, NODE_PROXY_SCALE,
   COLOR_PERSON, COLOR_EVENT,
   EVENT_BRIGHTNESS_MULT as _EVENT_MULT, RING_BRIGHTNESS as _RING_BRT,
 } from './constants.js';
@@ -22,13 +22,14 @@ export const RACE_COLORS = {
   '鲛族': new THREE.Color(0x7fb3d4),
 };
 
-function particleCount(degree) {
-  const r = nodeRadius(degree);
+function particleCount(degree, isPerson) {
+  const r = nodeRadius(degree, isPerson);
   return Math.max(300, Math.min(20000, Math.round(NODE_PARTICLE_DENSITY * r * r)));
 }
 
-function nodeRadius(degree) {
-  return 1 + Math.sqrt(degree) * NODE_RADIUS_COEFF;
+function nodeRadius(degree, isPerson) {
+  const baseRadius = 1 + Math.sqrt(degree) * NODE_RADIUS_COEFF;
+  return isPerson ? baseRadius * PERSON_RADIUS_MULT : baseRadius;
 }
 
 function randomDir() {
@@ -102,7 +103,7 @@ export function buildNodeMeshes(nodes, scene) {
 
   // Build particle geometry
   let totalParticles = 0;
-  nodes.forEach(n => (totalParticles += particleCount(n.degree || 0)));
+  nodes.forEach(n => (totalParticles += particleCount(n.degree || 0, n.type === 'Person')));
 
   const aOffset    = new Float32Array(totalParticles * 3);
   const aNodeIdx   = new Float32Array(totalParticles);
@@ -111,8 +112,9 @@ export function buildNodeMeshes(nodes, scene) {
 
   let pOff = 0;
   nodes.forEach((n, ni) => {
-    const count  = particleCount(n.degree || 0);
-    const radius = nodeRadius(n.degree || 0);
+    const isPerson = n.type === 'Person';
+    const count  = particleCount(n.degree || 0, isPerson);
+    const radius = nodeRadius(n.degree || 0, isPerson);
     const isOcta = n.type !== 'Person';
     for (let i = 0; i < count; i++) {
       const [dx, dy, dz] = isOcta ? randomL1Dir() : randomDir();
@@ -146,13 +148,13 @@ export function buildNodeMeshes(nodes, scene) {
   const dummy = new THREE.Object3D();
   persons.forEach((n, i) => {
     dummy.position.set(n.x * SPREAD, n.y * SPREAD, n.z * SPREAD);
-    dummy.scale.setScalar(nodeRadius(n.degree || 0) * NODE_PROXY_SCALE);
+    dummy.scale.setScalar(nodeRadius(n.degree || 0, true) * NODE_PROXY_SCALE);
     dummy.updateMatrix();
     proxyPersonMesh.setMatrixAt(i, dummy.matrix);
   });
   events.forEach((n, i) => {
     dummy.position.set(n.x * SPREAD, n.y * SPREAD, n.z * SPREAD);
-    dummy.scale.setScalar(nodeRadius(n.degree || 0) * NODE_PROXY_SCALE);
+    dummy.scale.setScalar(nodeRadius(n.degree || 0, false) * NODE_PROXY_SCALE);
     dummy.updateMatrix();
     proxyEventMesh.setMatrixAt(i, dummy.matrix);
   });

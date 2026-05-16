@@ -136,8 +136,13 @@ export function buildEdgeMeshes(nodes, edges, scene) {
    *
    * toggles — { showSkeleton, showEmotion, showWeak }
    */
-  function updateEdgeColors(focusNodeSet, { showSkeleton = true, showEmotion = true, showWeak = true } = {}) {
+  function updateEdgeColors(
+    focusNodeSet,
+    { showSkeleton = true, showEmotion = true, showWeak = true, focusBlend = 1 } = {}
+  ) {
+    const clampedBlend = Math.max(0, Math.min(1, focusBlend));
     const catVisible = { skeleton: showSkeleton, emotion: showEmotion, weak: showWeak };
+    const tempColor = new THREE.Color();
 
     Object.entries(catData).forEach(([cat, { colorArr, colorBuf, edgeMeta }]) => {
       if (meshes[cat]) meshes[cat].visible = catVisible[cat];
@@ -146,7 +151,9 @@ export function buildEdgeMeshes(nodes, edges, scene) {
       edgeMeta.forEach(({ source, target, baseColor, colorOffset }) => {
         const focused = focusNodeSet === null
           || (focusNodeSet.has(source) && focusNodeSet.has(target));
-        const color = focused ? baseColor : DIM_EDGE_COLOR;
+        const color = focused
+          ? baseColor
+          : tempColor.copy(baseColor).lerp(DIM_EDGE_COLOR, clampedBlend);
         for (let i = 0; i < SEG_PER_EDGE; i++) {
           writeSegColor(colorArr, colorOffset + i * 6, color);
         }

@@ -95,6 +95,7 @@ uniform sampler2D edgeTex;
 uniform float uTime;
 uniform float uPointSizeScale;
 uniform float uFlowPaused;
+uniform float uEdgeVisibility;
 
 attribute float aEdgeIdx;
 attribute float aEdgeT;      // pre-assigned position along bezier (0-1)
@@ -124,7 +125,7 @@ void main() {
   vec4 e3 = texture2D(edgeTex, vec2((base + 3.5) / 1024.0, 0.5));
 
   vColor = e3.rgb;
-  vAlpha = ${EDGE_PARTICLE_ALPHA};
+  vAlpha = ${EDGE_PARTICLE_ALPHA} * uEdgeVisibility * e3.a;
 
   vec3 pos = bezier2(e0.rgb, e1.rgb, e2.rgb, aEdgeT);
 
@@ -183,6 +184,7 @@ export function createEdgeFlowMaterial(edgeTex) {
       uTime:          { value: 0 },
       uPointSizeScale:{ value: 1.0 },
       uFlowPaused:    { value: 0 },
+      uEdgeVisibility:{ value: 1.0 },
     },
     transparent: true,
     depthWrite:  false,
