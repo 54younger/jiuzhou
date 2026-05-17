@@ -39,9 +39,25 @@
 
   <div class="sidebar-divider"></div>
   <div class="sidebar-title">边显示</div>
-  <label class="toggle-row"><input type="checkbox" id="toggle-weak-edges" checked/> 弱关系</label>
-  <label class="toggle-row"><input type="checkbox" id="toggle-skeleton-edges" checked/> 血缘/师承</label>
-  <label class="toggle-row"><input type="checkbox" id="toggle-emotion-edges" checked/> 情感/敌对</label>
+  <label class="toggle-row">
+    <input type="checkbox" id="toggle-weak-edges" checked/>
+    <span class="edge-swatch edge-swatch--single" style="background:var(--edge-color-weak)" aria-hidden="true"></span>
+    弱关系
+  </label>
+  <label class="toggle-row">
+    <input type="checkbox" id="toggle-skeleton-edges" checked/>
+    <span class="edge-swatch edge-swatch--single" style="background:var(--edge-color-skeleton)" aria-hidden="true"></span>
+    血缘/师承
+  </label>
+  <label class="toggle-row">
+    <input type="checkbox" id="toggle-emotion-edges" checked/>
+    <span class="edge-swatch edge-swatch--tri" aria-hidden="true">
+      <span style="background:var(--edge-color-ally)"></span>
+      <span style="background:var(--edge-color-warm)"></span>
+      <span style="background:var(--edge-color-hostile)"></span>
+    </span>
+    情感/敌对
+  </label>
 
   <div class="sidebar-divider"></div>
   <div class="sidebar-title">种族模式</div>

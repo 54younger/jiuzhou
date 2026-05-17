@@ -9,7 +9,7 @@ export function computeRaceHighlightSet(nodeDataMap, edges, activeRace, raceMode
 
   nodeDataMap.forEach((n, id) => {
     const matches = (n.race && allowedRaces.has(n.race)) ||
-      (n.race_category && Array.from(allowedRaces).some(r => n.race_category.startsWith(r)));
+      (n.race_category && Array.from(allowedRaces).some(r => n.race_category === `${r}人物`));
     if (matches && n.type === 'Person') raceNodeIds.add(id);
   });
 
@@ -27,6 +27,11 @@ export function computeRaceHighlightSet(nodeDataMap, edges, activeRace, raceMode
       const src = nodeDataMap.get(e.source);
       if (src && src.type === 'Event') storySet.add(e.source);
     }
+  });
+
+  storySet.forEach(id => {
+    const n = nodeDataMap.get(id);
+    if (n && n.type === 'Person' && !raceNodeIds.has(id)) storySet.delete(id);
   });
   return storySet;
 }

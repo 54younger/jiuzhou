@@ -53,6 +53,7 @@ export function buildEdgeParticles(nodes, edges, scene) {
       count,
       source: e.source,
       target: e.target,
+      category: e.category,
     });
   });
 
@@ -131,11 +132,19 @@ export function buildEdgeParticles(nodes, edges, scene) {
     mat.uniforms.uEdgeVisibility.value = Math.max(0, Math.min(1, v));
   }
 
-  function updateFocus(focusNodeSet, dimmedAlpha = DIMMED_FOCUS_ALPHA, focusBlend = 1) {
+  function updateFocus(focusNodeSet, dimmedAlpha = DIMMED_FOCUS_ALPHA, focusBlend = 1, catVisible = {}) {
     const dimmed = Math.max(0, Math.min(1, dimmedAlpha));
     const blend = Math.max(0, Math.min(1, focusBlend));
     const blendedDimmed = 1 + (dimmed - 1) * blend;
+    const showSkeleton = catVisible.showSkeleton !== false;
+    const showEmotion  = catVisible.showEmotion  !== false;
     strongEdges.forEach((e, i) => {
+      const catOn = (e.category === 'skeleton' && showSkeleton)
+                 || (e.category === 'emotion'  && showEmotion);
+      if (!catOn) {
+        edgeData[(i * 4 + 3) * 4 + 3] = 0;
+        return;
+      }
       const focused = focusNodeSet === null
         || (focusNodeSet.has(e.source) && focusNodeSet.has(e.target));
       edgeData[(i * 4 + 3) * 4 + 3] = focused ? 1 : blendedDimmed;

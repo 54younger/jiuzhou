@@ -13,6 +13,13 @@
   --font-serif:  'Noto Serif SC', 'Noto Serif', serif;
   --font-body:   system-ui, -apple-system, sans-serif;
   --topbar-h:    52px;
+
+  /* 边颜色 — 与 constants.js 保持同步 */
+  --edge-color-skeleton: #bcd7e8;
+  --edge-color-weak:     #4a5870;
+  --edge-color-ally:     #7ec8a3;
+  --edge-color-hostile:  #c44a3d;
+  --edge-color-warm:     #bcd7e8;
 }
 
 html, body {
@@ -138,6 +145,16 @@ html, body {
 .toggle-row:hover { color: var(--text); }
 .toggle-row input[type="checkbox"],
 .toggle-row input[type="radio"] { accent-color: var(--accent); cursor: pointer; }
+
+/* 边色色标 */
+.edge-swatch {
+  display: inline-flex; align-items: stretch; flex-shrink: 0;
+  border-radius: 2px; overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(0,0,0,0.40), 0 0 4px rgba(255,255,255,0.04);
+}
+.edge-swatch--single { width: 14px; height: 6px; }
+.edge-swatch--tri    { width: 22px; height: 6px; }
+.edge-swatch--tri > span { flex: 1 1 0; display: block; }
 
 /* Density segmented control */
 .density-seg {

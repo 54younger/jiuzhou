@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: biography-agent
+Version: 0.1.0
+Requires-Python: >=3.11
+Requires-Dist: openai>=1.30
+Provides-Extra: retrieval
+Requires-Dist: faiss-cpu>=1.8; extra == "retrieval"
+Requires-Dist: sentence-transformers>=3.0; extra == "retrieval"
+Requires-Dist: rank-bm25>=0.2; extra == "retrieval"
+Requires-Dist: numpy>=1.26; extra == "retrieval"
+Provides-Extra: dev
+Requires-Dist: pytest>=8.0; extra == "dev"
+Requires-Dist: pytest-cov>=5.0; extra == "dev"

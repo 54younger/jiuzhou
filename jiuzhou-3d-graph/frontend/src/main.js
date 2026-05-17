@@ -147,7 +147,10 @@ async function main() {
     }
 
     const dimmedAlpha = isHoverFocusMode ? HOVER_DIMMED_EDGE_ALPHA : undefined;
-    edgeParticles.updateFocus(focusNodeSet, dimmedAlpha, focusBlend);
+    edgeParticles.updateFocus(focusNodeSet, dimmedAlpha, focusBlend, {
+      showSkeleton: state.showSkeleton,
+      showEmotion:  state.showEmotion,
+    });
 
     updateEdgeColors(focusNodeSet, {
       showSkeleton: state.showSkeleton,
@@ -227,18 +230,6 @@ async function main() {
       openNode(targetId);
       refreshVisuals();
     });
-    // When opening a Person node, use its race_category (e.g. "华族人物")
-    // as the active race filter (trim trailing '人物').
-    if (n.type === 'Person') {
-      const rc = n.race_category || '';
-      const derived = rc.replace(/人物$/, '').trim();
-      state.activeRace = derived.length ? derived : (n.race || null);
-      // Update sidebar buttons to reflect selection
-      document.querySelectorAll('#race-filter-list .race-btn').forEach(btn => {
-        const r = btn.dataset.race;
-        if (r === state.activeRace) btn.classList.add('active'); else btn.classList.remove('active');
-      });
-    }
     refreshVisuals();
   }
 
